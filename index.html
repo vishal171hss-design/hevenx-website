@@ -40,26 +40,16 @@
   .hero-tag b{display:block;font-size:16px;font-family:'Space Grotesk',sans-serif;}
   @media(max-width:920px){.hero-grid{grid-template-columns:1fr;}.hero h1{font-size:38px;}}
 
-  /* Extraordinary hero — looping product showcase */
-  .hero{padding:56px 0 60px;}
-  .hero h1{font-size:58px;}
-  .loop-frame{position:relative;aspect-ratio:1/1;max-height:460px;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(15,27,46,0.4);background:var(--surface);}
-  .loop-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:loopShow 16s infinite;}
-  .loop-frame img:nth-child(1){animation-delay:0s;}
-  .loop-frame img:nth-child(2){animation-delay:4s;}
-  .loop-frame img:nth-child(3){animation-delay:8s;}
-  .loop-frame img:nth-child(4){animation-delay:12s;}
-  @keyframes loopShow{0%{opacity:0;transform:scale(1);}3%{opacity:1;}22%{opacity:1;transform:scale(1.08);}25%{opacity:0;transform:scale(1.08);}100%{opacity:0;transform:scale(1.08);}}
-  .loop-badge{position:absolute;bottom:16px;left:16px;background:var(--gold);color:#3B2604;font-family:'Space Grotesk',sans-serif;font-weight:700;padding:12px 16px;border-radius:14px;font-size:13px;box-shadow:0 14px 30px -12px rgba(0,0,0,0.35);z-index:5;}
-  .loop-badge b{display:block;font-size:20px;}
-  .loop-dots{position:absolute;bottom:16px;right:16px;display:flex;gap:6px;z-index:5;}
-  .loop-dots span{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.5);animation:dotPulse 16s infinite;}
-  .loop-dots span:nth-child(1){animation-delay:0s;}
-  .loop-dots span:nth-child(2){animation-delay:4s;}
-  .loop-dots span:nth-child(3){animation-delay:8s;}
-  .loop-dots span:nth-child(4){animation-delay:12s;}
-  @keyframes dotPulse{0%{background:rgba(255,255,255,0.5);}3%,22%{background:var(--gold);}25%,100%{background:rgba(255,255,255,0.5);}}
-  @media(max-width:920px){.loop-frame{max-height:320px;}}
+  /* Extraordinary hero — multi-card floating collage */
+  .collage{position:relative;height:460px;}
+  .collage-card{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 30px 60px -30px rgba(15,27,46,0.4);overflow:hidden;}
+  .collage-card img{border-radius:10px;width:100%;height:100%;object-fit:cover;}
+  .collage-1{width:230px;height:230px;top:0;left:30px;transform:rotate(-6deg);z-index:3;}
+  .collage-2{width:200px;height:260px;top:60px;right:10px;transform:rotate(5deg);z-index:2;}
+  .collage-3{width:190px;height:190px;bottom:0;left:100px;transform:rotate(4deg);z-index:1;}
+  .collage-badge{position:absolute;top:20px;right:180px;background:var(--gold);color:#3B2604;font-family:'Space Grotesk',sans-serif;font-weight:700;padding:12px 16px;border-radius:14px;font-size:13px;box-shadow:0 14px 30px -12px rgba(0,0,0,0.35);transform:rotate(-4deg);z-index:4;}
+  .collage-badge b{display:block;font-size:20px;}
+  @media(max-width:920px){.collage{height:320px;}.collage-1{width:170px;height:170px;left:10px;}.collage-2{width:150px;height:190px;right:0;top:40px;}.collage-3{width:140px;height:140px;left:70px;}.collage-badge{right:auto;left:0;top:0;}}
   @media(max-width:560px){.hero h1{font-size:36px;}}
 
   /* Category showcase */
@@ -86,8 +76,10 @@
   @keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
   @keyframes shimmer{0%{background-position:-200% 0;}100%{background-position:200% 0;}}
 
-  .loop-frame{animation:popIn .6s ease .1s both;}
-  .loop-badge{animation:badgeDrop .6s cubic-bezier(.34,1.56,.64,1) .5s both;}
+  .collage-1{--rot:-6deg;animation:popIn .6s ease .05s both, floatY 5.5s ease-in-out 0.6s infinite;}
+  .collage-2{--rot:5deg;animation:popIn .6s ease .2s both, floatY 6.5s ease-in-out 0.8s infinite;}
+  .collage-3{--rot:4deg;animation:popIn .6s ease .35s both, floatY 6s ease-in-out 1s infinite;}
+  .collage-badge{animation:badgeDrop .6s cubic-bezier(.34,1.56,.64,1) .5s both;}
   .hero-eyebrow-anim{animation:fadeUp .6s ease both;}
   .hero h1{animation:fadeUp .7s ease .08s both;}
   .hero p{animation:fadeUp .7s ease .16s both;}
@@ -282,13 +274,11 @@
         </div>
       </div>
       <div class="hero-visual">
-        <div class="loop-frame" id="heroCollage">
-          <img src="images/ev-charger-portable.jpg" alt="HevenX EV charger">
-          <img src="images/electric-cloth-dryer.jpg" alt="HevenX Electric Cloth Dryer">
-          <img src="images/coffee-maker.jpg" alt="HevenX Espresso Coffee Maker">
-          <img src="images/stand-mixer-2000w.jpg" alt="HevenX Stand Mixer">
-          <div class="loop-badge">13+<b>products</b></div>
-          <div class="loop-dots"><span></span><span></span><span></span><span></span></div>
+        <div class="collage" id="heroCollage">
+          <div class="collage-badge">13+<b>products</b></div>
+          <div class="collage-card collage-1"><img src="images/ev-charger-portable.jpg" alt="HevenX EV charger"></div>
+          <div class="collage-card collage-2"><img src="images/electric-cloth-dryer.jpg" alt="HevenX Electric Cloth Dryer"></div>
+          <div class="collage-card collage-3"><img src="images/coffee-maker.jpg" alt="HevenX Espresso Coffee Maker"></div>
         </div>
       </div>
     </div>
