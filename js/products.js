@@ -16,7 +16,7 @@ const PRODUCTS = [
       "Holds up to 10–12 garments per cycle — ideal for small families",
       "Runs on a standard 15A socket, no special wiring needed"
     ],
-    description: "No balcony, no clothesline, no problem. The HevenX Electric Cloth Dryer gives you a dedicated indoor drying cabinet that works through monsoon, pollution and dust — fold it out after a wash, fold it away when you're done."
+    description: "No balcony, no clothesline, no problem. The HevenX Electric Cloth Dryer gives you a dedicated indoor drying cabinet that works through monsoon, pollution and dust — fold it out after a wash, fold it away when you're done. A popular electric clothes dryer machine for apartments and flats across India, imported and wholesaled by Avira Global, Ahmedabad."
   },
   {
     sku: "OMK-01",
@@ -33,7 +33,7 @@ const PRODUCTS = [
       "Removable plates for a quick rinse-and-wipe cleanup",
       "Compact upright storage — fits in any kitchen cabinet"
     ],
-    description: "Skip the flipping and the oil splatter. The HevenX Omelette Maker seals your eggs between two non-stick plates and cooks them evenly in minutes, so breakfast is ready before your coffee is."
+    description: "Skip the flipping and the oil splatter. The HevenX Omelette Maker seals your eggs between two non-stick plates and cooks them evenly in minutes, so breakfast is ready before your coffee is. A compact electric omelette maker machine for Indian kitchens, available retail and wholesale from Avira Global."
   },
   {
     sku: "BCT-X",
@@ -50,7 +50,7 @@ const PRODUCTS = [
       "Sturdy steel frame built for daily use",
       "Wipeable, water-resistant top surface"
     ],
-    description: "Model X is our compact, everyday changing table — cushioned, rail-protected and rolling wherever you need it, with two shelves of storage built in."
+    description: "Model X is our compact, everyday changing table — cushioned, rail-protected and rolling wherever you need it, with two shelves of storage built in. A practical baby changing table and diaper station for Indian homes, imported by Avira Global."
   },
   {
     sku: "BCT-H",
@@ -67,7 +67,7 @@ const PRODUCTS = [
       "Sturdy steel frame built for daily use",
       "Wipeable, water-resistant top surface"
     ],
-    description: "Model H is our premium changing station — extra basket storage, a hanging toy arch to keep baby settled, and height-adjustable legs for parents of any height."
+    description: "Model H is our premium changing station — extra basket storage, a hanging toy arch to keep baby settled, and height-adjustable legs for parents of any height. A premium baby changing table for nurseries and homes across India."
   },
   {
     sku: "EVC-07",
@@ -84,7 +84,7 @@ const PRODUCTS = [
       "Live display shows charging current, voltage, power draw and session time",
       "Fits standard single-phase home connections — no phase upgrade needed"
     ],
-    description: "Our 7kW Wall Mount charger installs permanently by your parking spot and runs on the single-phase power most Indian homes already have — plug in overnight and wake up to a full charge."
+    description: "Our 7kW Wall Mount charger installs permanently by your parking spot and runs on the single-phase power most Indian homes already have — plug in overnight and wake up to a full charge. A reliable home EV charger for electric cars in India, wholesaled by Avira Global, Ahmedabad."
   },
   {
     sku: "EVC-22",
@@ -101,7 +101,7 @@ const PRODUCTS = [
       "Built-in RCD (residual current protection) for shock-safe daily use",
       "Requires a three-phase connection — our team can advise before purchase"
     ],
-    description: "The 22kW Portable is our fastest charger in a round, carry-anywhere design — built for three-phase connections and drivers who want flexibility across multiple parking spots."
+    description: "The 22kW Portable is our fastest charger in a round, carry-anywhere design — built for three-phase connections and drivers who want flexibility across multiple parking spots. A fast portable EV charger for homes and businesses, imported and wholesaled by Avira Global."
   },
   {
     sku: "IIM-01",
@@ -118,7 +118,7 @@ const PRODUCTS = [
       "Auto shut-off when the ice basket is full",
       "Recirculating water system for quiet, efficient operation"
     ],
-    description: "Parties, summer afternoons, or just a cold glass of water — the HevenX Instant Ice Maker turns tap water into ice in minutes, right on your countertop, with no installation at all."
+    description: "Parties, summer afternoons, or just a cold glass of water — the HevenX Instant Ice Maker turns tap water into ice in minutes, right on your countertop, with no installation at all. A compact countertop ice maker machine for Indian homes and small businesses."
   },
   {
     sku: "SMX-15",
@@ -135,7 +135,7 @@ const PRODUCTS = [
       "Non-slip base keeps the mixer steady while running",
       "Easy-clean detachable bowl and beaters"
     ],
-    description: "Our 1500W dough maker is the everyday workhorse — enough power for regular baking and dough without the premium price tag."
+    description: "Our 1500W dough maker is the everyday workhorse — enough power for regular baking and dough without the premium price tag. An affordable electric stand mixer for home kitchens, bakeries and cafes, wholesaled by Avira Global."
   },
   {
     sku: "SMX-20",
@@ -152,7 +152,7 @@ const PRODUCTS = [
       "Splash guard keeps flour and batter off your counter",
       "Non-slip base keeps the mixer steady even at high speed"
     ],
-    description: "The 2000W Premium is our flagship mixer — a heavier build, a stronger motor, and enough capacity for serious, frequent baking."
+    description: "The 2000W Premium is our flagship mixer — a heavier build, a stronger motor, and enough capacity for serious, frequent baking. A powerful electric dough maker for home bakers and small bakeries across India."
   },
   {
     sku: "FSP-01",
@@ -169,7 +169,7 @@ const PRODUCTS = [
       "Multiple connector tips included for wide device compatibility",
       "Lightweight build for easy one-hand carrying"
     ],
-    description: "Backup power that folds into a bag. The HevenX Foldable Solar Panel pairs with your power station to keep essentials running through outages, road trips or a weekend off-grid."
+    description: "Backup power that folds into a bag. The HevenX Foldable Solar Panel pairs with your power station to keep essentials running through outages, road trips or a weekend off-grid. A portable solar panel charger for homes and travel, imported by Avira Global."
   },
   {
     sku: "ECM-01",
@@ -186,7 +186,7 @@ const PRODUCTS = [
       "Cup-warming top plate keeps servings at the right temperature",
       "Auto shut-off for safety after each use"
     ],
-    description: "Your morning run to the café, replaced by your own kitchen counter. The HevenX Espresso Maker pulls proper 15-bar shots and steams milk for lattes and cappuccinos at home."
+    description: "Your morning run to the café, replaced by your own kitchen counter. The HevenX Espresso Maker pulls proper 15-bar shots and steams milk for lattes and cappuccinos at home. A compact espresso coffee machine for Indian homes and small cafes."
   },
   {
     sku: "BSC-01",
@@ -203,7 +203,7 @@ const PRODUCTS = [
       "Simple wall-mount installation kit included",
       "Compact profile fits above sinks, cisterns or vanity units"
     ],
-    description: "Give your bathroom counter some breathing room. The HevenX Storage Cabinet mounts flush to the wall and keeps everything visible behind glass doors, so nothing gets lost in a drawer."
+    description: "Give your bathroom counter some breathing room. The HevenX Storage Cabinet mounts flush to the wall and keeps everything visible behind glass doors, so nothing gets lost in a drawer. A wall-mounted bathroom storage cabinet for modern Indian homes."
   },
   {
     sku: "SWR-01",
@@ -220,7 +220,7 @@ const PRODUCTS = [
       "Microfibre cleaning pads lift dust and grime in a single pass",
       "Safety rope included for extra peace of mind on upper floors"
     ],
-    description: "Skip the ladder and the squeegee. The HevenX Window Cleaning Robot suctions onto glass and works its way across the surface on remote control, built-in battery backup included for safety."
+    description: "Skip the ladder and the squeegee. The HevenX Window Cleaning Robot suctions onto glass and works its way across the surface on remote control, built-in battery backup included for safety. A smart automatic window cleaning robot for high-rise homes across India."
   }
 ];
 

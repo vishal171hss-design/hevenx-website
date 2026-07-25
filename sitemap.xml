@@ -17,4 +17,10 @@
   <url><loc>https://hevenx.in/product.html?sku=ECM-01</loc><priority>0.8</priority></url>
   <url><loc>https://hevenx.in/product.html?sku=BSC-01</loc><priority>0.8</priority></url>
   <url><loc>https://hevenx.in/product.html?sku=SWR-01</loc><priority>0.8</priority></url>
+  <url><loc>https://hevenx.in/faq.html</loc><priority>0.6</priority></url>
+  <url><loc>https://hevenx.in/blog/</loc><priority>0.6</priority></url>
+  <url><loc>https://hevenx.in/blog/ev-charger-buying-guide.html</loc><priority>0.6</priority></url>
+  <url><loc>https://hevenx.in/blog/electric-cloth-dryer-guide.html</loc><priority>0.6</priority></url>
+  <url><loc>https://hevenx.in/blog/stand-mixer-guide.html</loc><priority>0.6</priority></url>
+  <url><loc>https://hevenx.in/blog/wholesale-vs-retail-guide.html</loc><priority>0.6</priority></url>
 </urlset>
