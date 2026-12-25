@@ -384,3 +384,6 @@ body{overflow-x:hidden;}
 }
 .mesh-bg{display:none!important;}
 main{background:radial-gradient(900px 420px at 88% 0,rgba(240,169,59,.18),transparent 65%),radial-gradient(800px 460px at 8% 8%,rgba(62,111,168,.14),transparent 65%);background-repeat:no-repeat;background-size:100% 760px;}
+.rotating-badge .rb-text{display:inline!important;}
+.rotating-badge .rb-item{display:none!important;position:static!important;opacity:1!important;transform:none!important;animation:none!important;}
+.rotating-badge .rb-item:first-child{display:inline!important;}
