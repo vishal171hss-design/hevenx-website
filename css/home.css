@@ -28,8 +28,6 @@
 .cg:focus-visible{outline:none;}
 .cg:focus-visible .cg-in{outline:3px solid var(--sky);outline-offset:3px;}
 @media(hover:hover){.cg:hover{z-index:4;}.cg:hover .cg-in{transform:rotate(0) scale(1.05);box-shadow:0 34px 60px -28px rgba(15,27,46,.55);}}
-.cg-badge{position:absolute;left:50%;top:50%;z-index:5;transform:translate(-50%,-50%) rotate(-5deg);background:var(--gold);color:#3B2604;font:600 15px 'Space Grotesk',sans-serif;padding:10px 16px;border-radius:14px;box-shadow:0 14px 28px -12px rgba(0,0,0,.4);white-space:nowrap;pointer-events:none;}
-.cg-badge b{font-size:22px;}
 
 /* Categories */
 .hm-cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
@@ -77,7 +75,6 @@
   .cg3{animation-delay:.24s,1.5s;animation-duration:.8s,6.6s;}
   .cg4{animation-delay:.36s,2.3s;animation-duration:.8s,7.4s;}
   .cg:hover,.cg:focus-visible{animation-play-state:paused;}
-  .cg-badge{animation:pop .5s cubic-bezier(.34,1.56,.64,1) .8s both;}
   .anim .rv{opacity:0;}
   .anim .rv.in{opacity:1;animation:up .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*90ms);}
   .anim .hm-why .rv svg *{stroke-dasharray:90;stroke-dashoffset:90;}
@@ -110,7 +107,6 @@
   .cg-in{padding:8px;border-radius:18px;}
   .cg-lbl{padding:8px 3px 2px;}
   .cg-lbl b,.cg-lbl span{font-size:13.5px;}
-  .cg-badge{font-size:13px;padding:7px 12px;}.cg-badge b{font-size:18px;}
   .hm-cats{gap:12px;}
   .hm-cat .lbl{padding:12px;}
   .hm-cat b{font-size:15px;}
