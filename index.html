@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
 <link rel="canonical" href="https://hevenx.in/">
-<link rel="stylesheet" href="/css/style-2.css?v=20261226j">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226k">
 <style>
   .hero{padding:64px 0 56px;position:relative;overflow:hidden;}
   .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
@@ -207,6 +207,7 @@
   #heroCollage .collage-card:hover,#heroCollage .collage-card:focus-visible{z-index:6;border-color:var(--gold);animation-play-state:paused;}
   @media(prefers-reduced-motion:reduce){#heroCollage .collage-card{animation:none;}}
 </style>
+<link rel="stylesheet" href="/css/home.css?v=20261226k">
 <meta property="og:locale" content="en_IN">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#16294A">
@@ -329,105 +330,49 @@
 
   <svg class="wave-divider" viewBox="0 0 1440 56" preserveAspectRatio="none"><path d="M0,32 C240,60 480,0 720,16 C960,32 1200,56 1440,24 L1440,56 L0,56 Z"></path></svg>
 
-  <section class="section wrap reveal">
-    <div class="section-head">
-      <div>
-        <h2>Shop by category</h2>
-        <p>Four categories, 14 products, one direct importer.</p>
-      </div>
-    </div>
-    <div class="cat-showcase reveal-stagger">
-      <a class="cat-tile" href="/shop?cat=kitchen">
-        <img loading="lazy" width="520" height="520" decoding="async" src="/images/coffee-maker-sm.webp" alt="Kitchen appliances">
-        <div class="cat-tile-label"><span class="mono">05 PRODUCTS</span><b>Kitchen</b></div>
-      </a>
-      <a class="cat-tile" href="/shop?cat=home">
-        <img loading="lazy" width="520" height="520" decoding="async" src="/images/electric-cloth-dryer-sm.webp" alt="Home essentials">
-        <div class="cat-tile-label"><span class="mono">03 PRODUCTS</span><b>Home &amp; storage</b></div>
-      </a>
-      <a class="cat-tile" href="/shop?cat=baby">
-        <img loading="lazy" width="520" height="520" decoding="async" src="/images/baby-changing-table-h-sm.webp" alt="Baby essentials">
-        <div class="cat-tile-label"><span class="mono">02 PRODUCTS</span><b>Baby</b></div>
-      </a>
-      <a class="cat-tile" href="/shop?cat=power">
-        <img loading="lazy" width="520" height="520" decoding="async" src="/images/products/ev-portable-charger-7-2kw/card.webp" alt="EV and power essentials">
-        <div class="cat-tile-label"><span class="mono">04 PRODUCTS</span><b>EV &amp; power</b></div>
-      </a>
+  <section class="section wrap">
+    <div class="section-head rv"><div><h2>Shop by category</h2></div></div>
+    <div class="hm-cats">
+      <a class="hm-cat rv" href="/shop?cat=kitchen"><span class="pic"><img src="/images/products/stand-mixer-1900w/card.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>Kitchen</b><small>5 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="hm-cat rv" href="/shop?cat=home"><span class="pic"><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>Home &amp; storage</b><small>3 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="hm-cat rv" href="/shop?cat=baby"><span class="pic"><img src="/images/baby-changing-table-h-sm.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>Baby</b><small>2 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="hm-cat rv" href="/shop?cat=power"><span class="pic"><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>EV &amp; power</b><small>4 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
   </section>
 
-  <section class="section wrap reveal">
-    <div class="section-head">
-      <div>
-        <h2>Popular HevenX products</h2>
-        <p>A quick look across the HevenX range — full catalog with prices and specs is one tap away.</p>
-      </div>
-      <a class="btn btn-ghost btn-sm" href="/shop">View full catalog →</a>
-    </div>
-    <div class="grid reveal-stagger" id="featuredGrid">
-<a class="card card-link" href="/products/electric-cloth-dryer-2000w"><div class="card-media"><span class="sku mono">HVX-CD-2000</span><span class="cat-pill">Home</span><span class="badge-best">Best seller</span><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="HevenX 2000W electric cloth dryer with UV sterilisation and remote control" loading="lazy" decoding="async"></div><div class="card-body"><h3>Electric Cloth Dryer 2000W</h3><p class="card-tagline">Dry up to 20 kg of laundry indoors, rain or shine.</p><div class="card-foot"><span class="price mono">₹7,399</span><span class="enquire">View →</span></div></div></a>
-<a class="card card-link" href="/products/ev-portable-charger-7-2kw"><div class="card-media"><span class="sku mono">HVX-EVC-7K</span><span class="cat-pill">EV & Power</span><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2kW portable EV charger with Type 2 connector and 5 metre cable" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-portable-charger-7-2kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>EV Portable Charger 7.2kW (Type 2)</h3><p class="card-tagline">Carry-anywhere 7.2kW charging for single-phase homes.</p><div class="card-foot"><span class="price mono">₹18,999</span><span class="enquire">View →</span></div></div></a>
-<a class="card card-link" href="/products/baby-changing-table-x-frame"><div class="card-media"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table with wheels and storage basket" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/baby-changing-table-x-frame/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View →</span></div></div></a>
-</div>
-    <div class="trust-bar">
-      <div class="trust-item"><span class="trust-icon">🚚</span><div><b>Direct importer</b><span>Sourced straight from manufacturers</span></div></div>
-      <div class="trust-item"><span class="trust-icon">📦</span><div><b>Wholesale ready</b><span>Bulk pricing for retailers</span></div></div>
-      <div class="trust-item"><span class="trust-icon">🇮🇳</span><div><b>Pan-India delivery</b><span>Retail and bulk orders</span></div></div>
-      <div class="trust-item"><span class="trust-icon">💬</span><div><b>Direct support</b><span>+91 99986 09761</span></div></div>
+  <section class="section wrap">
+    <div class="section-head rv"><div><h2>Popular products</h2></div><a class="btn btn-ghost btn-sm" href="/shop">See all 14 products</a></div>
+    <div class="grid" id="featuredGrid">
+      <a class="card card-link rv" href="/products/electric-cloth-dryer-2000w"><div class="card-media"><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="HevenX 2000W electric cloth dryer with UV sterilisation and remote control" loading="lazy" decoding="async"><span class="sku mono">HVX-CD-2000</span><span class="cat-pill">Home</span><span class="badge-best">Best seller</span></div><div class="card-body"><h3>Electric Cloth Dryer 2000W</h3><p class="card-tagline">Dry up to 20 kg of laundry indoors, rain or shine.</p><div class="card-foot"><span class="price mono">₹7,399</span><span class="enquire">View details</span></div></div></a>
+      <a class="card card-link rv" href="/products/ev-portable-charger-7-2kw"><div class="card-media"><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2kW portable EV charger with Type 2 gun, industrial plug and socket" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-portable-charger-7-2kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-EVC-7K</span><span class="cat-pill">EV & Power</span></div><div class="card-body"><h3>EV Portable Charger 7.2kW (Type 2)</h3><p class="card-tagline">Carry-anywhere 7.2kW charging for single-phase homes.</p><div class="card-foot"><span class="price mono">₹18,999</span><span class="enquire">View details</span></div></div></a>
+      <a class="card card-link rv" href="/products/stand-mixer-1900w"><div class="card-media"><img src="/images/products/stand-mixer-1900w/card.webp" width="520" height="520" alt="HevenX 1900W stand mixer in black with 6.2 litre steel bowl" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/stand-mixer-1900w/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-DM-1900</span><span class="cat-pill">Kitchen</span></div><div class="card-body"><h3>Stand Mixer 1900W, 6.2L</h3><p class="card-tagline">More power and capacity for serious, frequent baking.</p><div class="card-foot"><span class="price mono">₹9,999</span><span class="enquire">View details</span></div></div></a>
+      <a class="card card-link rv" href="/products/baby-changing-table-x-frame"><div class="card-media"><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table in grey with storage basket and wheels" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/baby-changing-table-x-frame/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View details</span></div></div></a>
+      <a class="card card-link rv" href="/products/ev-wallbox-charger-22kw"><div class="card-media"><img src="/images/products/ev-wallbox-charger-22kw/card.webp" width="520" height="520" alt="HevenX 22kW EV wallbox charger with Type 2 gun and charging app" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-wallbox-charger-22kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-EVC-22K</span><span class="cat-pill">EV & Power</span></div><div class="card-body"><h3>EV Wallbox Charger 22kW (Type 2)</h3><p class="card-tagline">Fast, fixed wall-mounted charging on a three-phase connection.</p><div class="card-foot"><span class="price mono">₹25,999</span><span class="enquire">View details</span></div></div></a>
+      <a class="card card-link rv" href="/products/espresso-coffee-maker-1050w"><div class="card-media"><img src="/images/coffee-maker-sm.webp" width="520" height="520" alt="HevenX 1050W 15 bar espresso coffee maker with steam wand" loading="lazy" decoding="async"><span class="sku mono">HVX-CM-1050</span><span class="cat-pill">Kitchen</span></div><div class="card-body"><h3>Espresso Coffee Maker 1050W, 15 Bar</h3><p class="card-tagline">Café-style espresso at your own counter.</p><div class="card-foot"><span class="price mono">₹8,999</span><span class="enquire">View details</span></div></div></a>
     </div>
   </section>
 
-  <section class="section wrap reveal">
-    <div class="section-head">
-      <div>
-        <h2>Why HevenX</h2>
-        <p>Hover a card to see what it means for you.</p>
-      </div>
-    </div>
-    <div class="why-grid reveal-stagger">
-      <div class="why-card">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">🚚</span><h3>Pan-India delivery</h3></div>
-          <div class="why-face why-back"><p>Retail and bulk orders shipped across every state we serve, tracked on WhatsApp.</p></div>
-        </div>
-      </div>
-      <div class="why-card">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">🏭</span><h3>Direct sourcing</h3></div>
-          <div class="why-face why-back"><p>We buy straight from manufacturers — no trading-agent layers pushing up your price.</p></div>
-        </div>
-      </div>
-      <div class="why-card">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">💬</span><h3>Fast WhatsApp reply</h3></div>
-          <div class="why-face why-back"><p>Every enquiry — retail or bulk — goes straight to our team, no ticket queue.</p></div>
-        </div>
-      </div>
-      <div class="why-card">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">🏢</span><h3>Since 2018</h3></div>
-          <div class="why-face why-back"><p>Avira Global has been importing and wholesaling from Ahmedabad since 2018.</p></div>
-        </div>
-      </div>
+  <section class="section wrap">
+    <div class="section-head rv"><div><h2>Why buy from HevenX</h2></div></div>
+    <div class="hm-why">
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg><h3>Pan-India delivery</h3><p>Retail and bulk orders shipped across India, with updates on WhatsApp.</p></div>
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h4v17zM3 21h18"/></svg><h3>Direct sourcing</h3><p>We buy straight from manufacturers, with no trading agents in between.</p></div>
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Up to 2-year warranty</h3><p>2 years on EV chargers and stand mixers, 1 year on the rest, plus 7-day returns.</p></div>
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.5-4.5A8 8 0 1 1 9 19z"/><path d="M9 11h6M9 14h4"/></svg><h3>Fast WhatsApp reply</h3><p>Every question goes straight to our Ahmedabad team.</p></div>
     </div>
   </section>
 
-  <section class="section wrap reveal">
-    <div class="section-head">
-      <div>
-        <h2>How ordering works</h2>
-        <p>No accounts, no checkout forms — just a straight line from enquiry to delivery.</p>
-      </div>
-    </div>
-    <div class="process">
-      <div class="process-step"><div class="process-num">1</div><h3>Enquire on WhatsApp</h3><p>Tap Buy now on any product or fill the quote form — tell us what you need and how many.</p></div>
-      <div class="process-step"><div class="process-num">2</div><h3>We confirm price &amp; ETA</h3><p>Our team replies with final pricing, GST and an honest delivery timeline — retail or bulk.</p></div>
-      <div class="process-step"><div class="process-num">3</div><h3>We ship, you track</h3><p>Once confirmed, your order ships pan-India with updates straight on WhatsApp.</p></div>
-    </div>
+  <section class="section wrap">
+    <div class="section-head rv"><div><h2>How ordering works</h2></div></div>
+    <ol class="hm-steps">
+      <li class="rv"><h3>Ask on WhatsApp</h3><p>Tap Buy on WhatsApp on any product, or fill the quote form below.</p></li>
+      <li class="rv"><h3>We confirm price and delivery</h3><p>You get the final price with GST and a delivery time.</p></li>
+      <li class="rv"><h3>We ship, you track</h3><p>Your order goes out with updates on WhatsApp.</p></li>
+    </ol>
   </section>
 
-  <section class="section wrap reveal" id="quick-enquiry">
-    <div class="enq-band">
+  <section class="section wrap" id="quick-enquiry">
+    <div class="enq-band rv">
       <div>
         <h2>Tell us what you need</h2>
         <p>One piece for your home or bulk stock for your shop. Our Ahmedabad team replies on WhatsApp with price, GST and delivery time.</p>
@@ -443,8 +388,8 @@
     </div>
   </section>
 
-  <section class="section wrap reveal">
-    <div class="story-v2">
+  <section class="section wrap">
+    <div class="story-v2 rv">
       <div class="story-v2-stats">
         <div class="big">2018<span>OPERATING AS A DIRECT IMPORTER &amp; WHOLESALER SINCE</span></div>
         <div class="story-v2-mini">
@@ -464,7 +409,6 @@
       </div>
     </div>
   </section>
-
 </main>
 
 <footer>
@@ -568,9 +512,10 @@ if(rbText){
   }, 2800);
 }
 </script>
+<script src="/js/home.js?v=20261226k"></script>
 <script src="/js/site-config.js?v=20261226e" defer></script>
 <script src="/js/enquiry.js?v=20261226b" defer></script>
-<script src="/js/common-2.js?v=20261226j" defer></script>
+<script src="/js/common-2.js?v=20261226k" defer></script>
 <script src="/js/cart-2.js?v=20261225" defer></script>
 </body>
 </html>
