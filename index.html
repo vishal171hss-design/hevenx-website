@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
 <link rel="canonical" href="https://hevenx.in/">
-<link rel="stylesheet" href="/css/style-2.css?v=20261226">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226b">
 <style>
   .hero{padding:64px 0 56px;position:relative;overflow:hidden;}
   .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
@@ -302,7 +302,7 @@
         <p>HevenX brings dependable, well-made home appliances, kitchen, baby and EV essentials to Indian homes and retailers — sourced, tested and ready to ship from Avira Global.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="/shop">Browse the catalog</a>
-          <a class="btn btn-ghost" href="/contact">Bulk / wholesale enquiry</a>
+          <a class="btn btn-ghost" href="/wholesale">Bulk / wholesale enquiry</a>
         </div>
         <div class="hero-trust"><span>Direct importer since 2018</span><span>Pan-India delivery</span><span>Quick WhatsApp support</span></div>
         <div class="hero-stats">
@@ -421,13 +421,20 @@
     </div>
   </section>
 
-  <section class="section wrap reveal">
-    <div class="cta-band">
+  <section class="section wrap reveal" id="quick-enquiry">
+    <div class="enq-band">
       <div>
-        <h2>Ready to stock up?</h2>
-        <p>Bulk pricing for retailers, single-unit orders for homes — same catalog, one WhatsApp line.</p>
+        <h2>Tell us what you need</h2>
+        <p>One piece for your home or bulk stock for your shop. Our Ahmedabad team replies on WhatsApp with price, GST and delivery time.</p>
       </div>
-      <a class="btn btn-primary" href="/contact">Get a quote →</a>
+      <form class="enq" data-enquiry="I want a quote." data-place="home form">
+        <div class="enq-grid">
+          <label class="wide">Product<select data-label="Product"><option>Electric Cloth Dryer 2000W</option><option>Omelette Maker 750W</option><option>Baby Changing Table, X-Frame</option><option>Baby Changing Table &amp; Diaper Station</option><option>EV Portable Charger 7.2kW (Type 2)</option><option>EV Wallbox Charger 22kW (Type 2)</option><option>Portable Ice Maker 12kg/24h</option><option>Stand Mixer 1500W, 5L</option><option>Stand Mixer 1900W, 6.2L</option><option>Foldable Solar Panel 200W</option><option>Foldable Solar Panel 100W</option><option>Espresso Coffee Maker 1050W, 15 Bar</option><option>Bathroom Storage Cabinet, 3-Layer Wall Mounted</option><option>Smart Window Cleaning Robot</option><option>Not sure, please help me choose</option></select></label>
+          <label>City or pincode<input data-label="City/pincode" required maxlength="60"></label>
+          <label>Quantity<input data-label="Quantity" type="number" inputmode="numeric" min="1" value="1" required></label>
+        </div>
+        <button class="btn btn-wa" type="submit">Get quote on WhatsApp</button>
+      </form>
     </div>
   </section>
 
@@ -470,6 +477,7 @@
       <a href="/shop">Shop catalog</a>
       <a href="/about">About Avira Global</a>
       <a href="/contact">Get a quote</a>
+      <a href="/wholesale">Wholesale &amp; dealers</a>
       <a href="/returns-warranty">Returns &amp; warranty</a>
     </div>
     <div class="foot-col">
@@ -555,6 +563,8 @@ if(rbText){
   }, 2800);
 }
 </script>
+<script src="/js/site-config.js?v=20261226b" defer></script>
+<script src="/js/enquiry.js?v=20261226b" defer></script>
 <script src="/js/common-2.js?v=20261225" defer></script>
 <script src="/js/cart-2.js?v=20261225" defer></script>
 </body>

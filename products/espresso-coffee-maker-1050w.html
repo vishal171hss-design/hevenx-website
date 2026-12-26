@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
-<link rel="stylesheet" href="/css/style-2.css?v=20261226">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226b">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -229,6 +229,16 @@
         <a class="btn btn-ghost" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20to%20buy%3A%20Espresso%20Coffee%20Maker%201050W%2C%2015%20Bar%20(HVX-CM-1050)%20-%20%E2%82%B98%2C999.%20Please%20confirm%20availability." target="_blank" rel="noopener">Buy on WhatsApp</a>
       </div>
       <p class="pd-share"><a href="https://wa.me/?text=Espresso%20Coffee%20Maker%201050W%2C%2015%20Bar%20-%20HevenX%20https%3A%2F%2Fhevenx.in%2Fproducts%2Fespresso-coffee-maker-1050w" target="_blank" rel="noopener">Share this product on WhatsApp</a></p>
+      <form class="enq" data-enquiry="I want a quote for: Espresso Coffee Maker 1050W, 15 Bar (HVX-CM-1050)" data-place="product form">
+        <h2>Get price and delivery time</h2>
+        <p>Fill this in and it opens as a ready message on WhatsApp.</p>
+        <div class="enq-grid">
+          <label>City or pincode<input data-label="City/pincode" required maxlength="60"></label>
+          <label>Quantity<input data-label="Quantity" type="number" inputmode="numeric" min="1" value="1" required></label>
+          <label class="wide">Buying for<select data-label="Buying for"><option>Home use</option><option>Shop or resale (wholesale price)</option><option>Office, society or project</option></select></label>
+        </div>
+        <button class="btn btn-wa" type="submit">Get quote on WhatsApp</button>
+      </form>
       <ul class="pd-bullets"><li>1050W semi-automatic espresso machine with 15 bar pressure</li><li>1500 ml removable water tank</li><li>Milk frother for lattes and cappuccinos</li><li>Tamper included</li><li>Fast heating with auto shut-off</li></ul>
       <div class="pd-desc">
         <h2>About this product</h2>
@@ -253,6 +263,7 @@
 <div class="sticky-buy" id="stickyBuy">
   <div class="sb-price mono">₹8,999</div>
   <button class="btn btn-primary" type="button" data-add-cart="HVX-CM-1050">Add to cart</button>
+  <a class="btn btn-wa" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20the%20best%20price%20for%3A%20Espresso%20Coffee%20Maker%201050W%2C%2015%20Bar%20%28HVX-CM-1050%29" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <footer>
@@ -270,6 +281,7 @@
       <a href="/shop">Shop catalog</a>
       <a href="/about">About Avira Global</a>
       <a href="/contact">Get a quote</a>
+      <a href="/wholesale">Wholesale &amp; dealers</a>
       <a href="/returns-warranty">Returns &amp; warranty</a>
     </div>
     <div class="foot-col">
@@ -296,6 +308,8 @@
 (function(){var s=document.getElementById('stickyBuy'),a=document.querySelector('.pd-actions');
 if(s&&a&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){s.classList.toggle('show',!x.isIntersecting);});}).observe(a);}})();
 </script>
+<script src="/js/site-config.js?v=20261226b" defer></script>
+<script src="/js/enquiry.js?v=20261226b" defer></script>
 <script src="/js/common-2.js?v=20261225" defer></script>
 <script src="/js/cart-2.js?v=20261225" defer></script>
 <script src="/js/reviews-data.js?v=20261226" defer></script>
