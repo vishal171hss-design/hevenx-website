@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
 <link rel="canonical" href="https://hevenx.in/">
-<link rel="stylesheet" href="/css/style-2.css?v=20261226b">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226c">
 <style>
   .hero{padding:64px 0 56px;position:relative;overflow:hidden;}
   .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
@@ -252,21 +252,13 @@
 </head>
 <body>
 
-<div class="topbar">
-  <div class="wrap topbar-inner">
-    <div class="topbar-left">
-      <a href="https://wa.me/919998609761" target="_blank" rel="noopener">+91 99986 09761</a>
-      <a href="mailto:hevenx.ecom@gmail.com">hevenx.ecom@gmail.com</a>
-    </div>
-    <span class="topbar-domain">www.hevenx.in</span>
-  </div>
-</div>
 <header>
   <div class="wrap nav">
     <a class="brand-logo" href="/"><img src="/images/logo.png" alt="HevenX by Avira Global"></a>
-    <nav class="navlinks">
-      <a href="/" class="active">Home</a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="/" class="active" aria-current="page">Home</a>
       <a href="/shop">Shop</a>
+      <a href="/wholesale">Wholesale</a>
       <a href="/blog/">Guides</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
@@ -277,12 +269,13 @@
     <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-nav" id="mobileNav">
-    <a href="/" class="active">Home</a>
-      <a href="/shop">Shop</a>
-      <a href="/blog/">Guides</a>
-      <a href="/about">About</a>
-      <a href="/contact">Contact</a>
-      <a href="/faq">FAQ</a>
+    <a href="/" class="active" aria-current="page">Home</a>
+    <a href="/shop">Shop</a>
+    <a href="/wholesale">Wholesale</a>
+    <a href="/blog/">Guides</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="/faq">FAQ</a>
     <a href="/cart">Cart</a>
     <a class="btn btn-primary mn-cta" href="/contact">Enquire now</a>
   </div>
@@ -361,8 +354,8 @@
     </div>
     <div class="grid reveal-stagger" id="featuredGrid">
 <a class="card card-link" href="/products/electric-cloth-dryer-2000w"><div class="card-media"><span class="sku mono">HVX-CD-2000</span><span class="cat-pill">Home</span><span class="badge-best">Best seller</span><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="HevenX 2000W electric cloth dryer with UV sterilisation and remote control" loading="lazy" decoding="async"></div><div class="card-body"><h3>Electric Cloth Dryer 2000W</h3><p class="card-tagline">Dry up to 20 kg of laundry indoors, rain or shine.</p><div class="card-foot"><span class="price mono">₹7,399</span><span class="enquire">View →</span></div></div></a>
-<a class="card card-link" href="/products/ev-portable-charger-7-2kw"><div class="card-media"><span class="sku mono">HVX-EVC-7K</span><span class="cat-pill">EV & Power</span><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2kW portable EV charger with Type 2 connector and 5 metre cable" loading="lazy" decoding="async"></div><div class="card-body"><h3>EV Portable Charger 7.2kW (Type 2)</h3><p class="card-tagline">Carry-anywhere 7.2kW charging for single-phase homes.</p><div class="card-foot"><span class="price mono">₹18,999</span><span class="enquire">View →</span></div></div></a>
-<a class="card card-link" href="/products/baby-changing-table-x-frame"><div class="card-media"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table with wheels and storage basket" loading="lazy" decoding="async"></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View →</span></div></div></a>
+<a class="card card-link" href="/products/ev-portable-charger-7-2kw"><div class="card-media"><span class="sku mono">HVX-EVC-7K</span><span class="cat-pill">EV & Power</span><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2kW portable EV charger with Type 2 connector and 5 metre cable" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-portable-charger-7-2kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>EV Portable Charger 7.2kW (Type 2)</h3><p class="card-tagline">Carry-anywhere 7.2kW charging for single-phase homes.</p><div class="card-foot"><span class="price mono">₹18,999</span><span class="enquire">View →</span></div></div></a>
+<a class="card card-link" href="/products/baby-changing-table-x-frame"><div class="card-media"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table with wheels and storage basket" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/baby-changing-table-x-frame/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View →</span></div></div></a>
 </div>
     <div class="trust-bar">
       <div class="trust-item"><span class="trust-icon">🚚</span><div><b>Direct importer</b><span>Sourced straight from manufacturers</span></div></div>
