@@ -23,8 +23,190 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
 <link rel="canonical" href="https://hevenx.in/">
-<link rel="stylesheet" href="/css/style-2.css?v=20261226f">
-<link rel="stylesheet" href="/css/home.css?v=20261226i">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226j">
+<style>
+  .hero{padding:64px 0 56px;position:relative;overflow:hidden;}
+  .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
+  .hero h1{font-size:52px;line-height:1.04;letter-spacing:-0.02em;margin:0 0 20px;color:var(--sky-deep);}
+  .hero h1 em{font-style:normal;color:var(--gold-deep);}
+  .hero p{font-size:17px;color:var(--ink-soft);max-width:460px;margin:0 0 32px;}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+  .hero-stats{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap;}
+  .hero-stats div{border-left:2px solid var(--olive);padding-left:12px;}
+  .hero-stats b{display:block;font-size:22px;font-family:'Space Grotesk',sans-serif;color:var(--sky-deep);}
+  .hero-stats span{font-size:12px;color:var(--ink-soft);}
+  .hero-visual{position:relative;}
+  .hero-tile{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;position:relative;box-shadow:0 24px 50px -30px rgba(15,27,46,0.35);}
+  .hero-tile img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%;}
+  .hero-tag{position:absolute;bottom:-16px;left:-16px;background:var(--sky-deep);color:#fff;padding:12px 16px;border-radius:12px;font-size:13px;box-shadow:0 12px 24px -12px rgba(15,27,46,0.5);}
+  .hero-tag b{display:block;font-size:16px;font-family:'Space Grotesk',sans-serif;}
+  @media(max-width:920px){.hero-grid{grid-template-columns:1fr;}.hero h1{font-size:38px;}}
+
+  /* Extraordinary hero — multi-card floating collage */
+  .collage{position:relative;height:460px;}
+  .collage-card{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 30px 60px -30px rgba(15,27,46,0.4);overflow:hidden;}
+  .collage-card img{border-radius:10px;width:100%;height:100%;object-fit:cover;}
+  .collage-1{width:230px;height:230px;top:0;left:30px;transform:rotate(-6deg);z-index:3;}
+  .collage-2{width:200px;height:260px;top:60px;right:10px;transform:rotate(5deg);z-index:2;}
+  .collage-3{width:190px;height:190px;bottom:0;left:100px;transform:rotate(4deg);z-index:1;}
+  .collage-badge{position:absolute;top:20px;right:180px;background:var(--gold);color:#3B2604;font-family:'Space Grotesk',sans-serif;font-weight:700;padding:12px 16px;border-radius:14px;font-size:13px;box-shadow:0 14px 30px -12px rgba(0,0,0,0.35);transform:rotate(-4deg);z-index:4;}
+  .collage-badge b{display:block;font-size:20px;}
+  @media(max-width:920px){.collage{height:320px;}.collage-1{width:170px;height:170px;left:10px;}.collage-2{width:150px;height:190px;right:0;top:40px;}.collage-3{width:140px;height:140px;left:70px;}.collage-badge{right:auto;left:0;top:0;}}
+  @media(max-width:560px){.hero h1{font-size:36px;}}
+
+  /* Category showcase */
+  .cat-showcase{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .cat-tile{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--sky-deep);}
+  .cat-tile img{width:100%;height:100%;object-fit:cover;opacity:0.75;transition:transform .3s ease, opacity .3s ease;}
+  .cat-tile:hover img{transform:scale(1.08);opacity:0.55;}
+  .cat-tile-label{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background:linear-gradient(0deg,rgba(15,27,46,0.85),transparent 60%);}
+  .cat-tile-label b{color:#fff;font-family:'Space Grotesk',sans-serif;font-size:17px;}
+  .cat-tile-label span{color:var(--gold);font-size:12px;font-family:'JetBrains Mono',monospace;}
+  @media(max-width:920px){.cat-showcase{grid-template-columns:repeat(2,1fr);}}
+
+  /* CTA band */
+  .cta-band{background:linear-gradient(135deg,var(--gold),#e08f1f);border-radius:22px;padding:44px 48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;}
+  .cta-band h2{font-size:26px;margin:0 0 6px;color:#3B2604;}
+  .cta-band p{margin:0;color:#5C3E0F;font-size:14.5px;}
+  .cta-band .btn-primary{background:#3B2604;color:#fff;}
+  .cta-band .btn-primary:hover{background:#2A1B03;}
+
+  /* Premium animations */
+  @keyframes floatY{0%,100%{transform:translateY(0) rotate(var(--rot,0deg));}50%{transform:translateY(-14px) rotate(var(--rot,0deg));}}
+  @keyframes popIn{from{opacity:0;transform:scale(0.85) rotate(var(--rot,0deg));}to{opacity:1;transform:scale(1) rotate(var(--rot,0deg));}}
+  @keyframes badgeDrop{from{opacity:0;transform:translateY(-16px) rotate(-4deg);}to{opacity:1;transform:translateY(0) rotate(-4deg);}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+  @keyframes shimmer{0%{background-position:-200% 0;}100%{background-position:200% 0;}}
+
+  .collage-1{--rot:-6deg;animation:popIn .6s ease .05s both, floatY 5.5s ease-in-out 0.6s infinite;}
+  .collage-2{--rot:5deg;animation:popIn .6s ease .2s both, floatY 6.5s ease-in-out 0.8s infinite;}
+  .collage-3{--rot:4deg;animation:popIn .6s ease .35s both, floatY 6s ease-in-out 1s infinite;}
+  .collage-badge{animation:badgeDrop .6s cubic-bezier(.34,1.56,.64,1) .5s both;}
+  .hero-eyebrow-anim{animation:fadeUp .6s ease both;}
+  .hero h1{animation:fadeUp .7s ease .08s both;}
+  .hero p{animation:fadeUp .7s ease .16s both;}
+  .hero-actions{animation:fadeUp .7s ease .24s both;}
+  .hero-stats{animation:fadeUp .7s ease .32s both;}
+
+  .reveal{opacity:1;transform:none;}
+  .reveal.in-view{opacity:1;transform:translateY(0);}
+  .reveal-stagger.in-view > *{animation:fadeUp .6s ease both;}
+  .reveal-stagger.in-view > *:nth-child(1){animation-delay:.05s;}
+  .reveal-stagger.in-view > *:nth-child(2){animation-delay:.14s;}
+  .reveal-stagger.in-view > *:nth-child(3){animation-delay:.23s;}
+  .reveal-stagger.in-view > *:nth-child(4){animation-delay:.32s;}
+
+  .btn-primary{position:relative;overflow:hidden;}
+  .cta-band{transition:transform .3s ease, box-shadow .3s ease;}
+  .cta-band:hover{transform:translateY(-3px);box-shadow:0 24px 50px -24px rgba(138,90,14,0.5);}
+  .card{will-change:transform;}
+  .cat-tile{will-change:transform;}
+
+  /* Extraordinary premium layer */
+  .hero h1 em{background:linear-gradient(100deg,var(--gold-deep),var(--gold) 40%,#ffd27a 55%,var(--gold) 70%,var(--gold-deep));background-size:300% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite;}
+  @keyframes shine{to{background-position:300% center;}}
+
+  .hero-visual{position:relative;}
+  .hero-visual::before{content:"";position:absolute;inset:-40px;background:radial-gradient(circle at 50% 40%,rgba(240,169,59,0.25),transparent 60%);filter:blur(20px);z-index:0;animation:pulseGlow 4.5s ease-in-out infinite;}
+  @keyframes pulseGlow{0%,100%{opacity:0.6;transform:scale(1);}50%{opacity:1;transform:scale(1.08);}}
+  .collage{transform-style:preserve-3d;transition:transform .3s ease-out;}
+
+  .btn-primary{transition:transform .25s ease, box-shadow .25s ease;}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(240,169,59,0.55);}
+  .btn-primary::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,0.55),transparent);transform:skewX(-20deg);transition:left .6s ease;}
+  .btn-primary:hover::after{left:130%;}
+  .btn-ghost{transition:transform .25s ease;}
+  .btn-ghost:hover{transform:translateY(-2px);}
+
+  .stat-count{display:inline-block;}
+
+  .hero-stats div{transition:transform .25s ease;}
+  .hero-stats div:hover{transform:translateY(-3px);}
+
+  .card{transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s ease, border-color .3s ease;}
+  .card:hover{border-color:var(--gold);}
+  .cat-tile{transition:transform .3s ease;}
+  .cat-tile:hover{transform:translateY(-4px);}
+
+  /* Advanced background mesh */
+  .hero{position:relative;isolation:isolate;}
+  .mesh-bg{position:absolute;inset:0;top:-20px;z-index:-1;overflow:hidden;}
+  .mesh-blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:0.35;animation:blobMove 14s ease-in-out infinite;}
+  .mesh-blob.b1{width:340px;height:340px;background:var(--gold);top:-100px;left:-60px;animation-delay:0s;}
+  .mesh-blob.b2{width:280px;height:280px;background:var(--sky);top:60px;right:-80px;animation-delay:3s;}
+  .mesh-blob.b3{width:220px;height:220px;background:var(--olive);bottom:-80px;left:35%;animation-delay:6s;}
+  @keyframes blobMove{0%,100%{transform:translate(0,0) scale(1);}33%{transform:translate(30px,-20px) scale(1.1);}66%{transform:translate(-20px,20px) scale(0.95);}}
+
+  /* Wave divider */
+  .wave-divider{display:block;width:100%;height:56px;margin-top:-2px;}
+  .wave-divider path{fill:var(--surface);}
+
+  /* Rotating trust badge in eyebrow */
+  .rotating-badge{position:relative;display:inline-flex;align-items:center;gap:8px;}
+  .rotating-badge .rb-text{position:relative;display:inline-block;min-width:210px;}
+  .rb-item{opacity:0;position:absolute;left:0;top:0;white-space:nowrap;transition:opacity .4s ease;}
+  .rb-item.show{opacity:1;position:relative;}
+
+  /* Icon trust bar */
+  .trust-bar{background:var(--surface);}
+  .trust-icon{width:38px;height:38px;border-radius:10px;background:#EAF0DC;display:flex;align-items:center;justify-content:center;font-size:17px;flex:none;transition:transform .3s ease, background .3s ease;}
+  .trust-item:hover .trust-icon{transform:rotate(-8deg) scale(1.1);background:var(--gold);}
+
+  /* Magnetic-feel buttons already have shine; add subtle scale pulse on CTA band button */
+  .cta-band .btn-primary{animation:ctaPulse 2.6s ease-in-out infinite;}
+  @keyframes ctaPulse{0%,100%{box-shadow:0 0 0 0 rgba(59,38,4,0.0);}50%{box-shadow:0 0 0 8px rgba(59,38,4,0.06);}}
+
+  /* How it works */
+  .process{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;counter-reset:step;}
+  .process::before{content:"";position:absolute;top:34px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,var(--line) 0 8px,transparent 8px 16px);z-index:0;}
+  .process-step{position:relative;z-index:1;text-align:center;padding:0 20px;}
+  .process-num{width:68px;height:68px;border-radius:50%;background:var(--surface);border:2px solid var(--sky-deep);color:var(--sky-deep);font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;transition:transform .3s ease, background .3s ease, color .3s ease;}
+  .process-step:hover .process-num{background:var(--sky-deep);color:#fff;transform:scale(1.08);}
+  .process-step h3{font-size:16px;margin:0 0 8px;color:var(--sky-deep);}
+  .process-step p{font-size:13.5px;color:var(--ink-soft);margin:0;max-width:220px;margin-inline:auto;}
+  @media(max-width:920px){.process{grid-template-columns:1fr;gap:30px;}.process::before{display:none;}}
+  @media(max-width:560px){.rotating-badge .rb-text{min-width:150px;}.eyebrow{font-size:10.5px;flex-wrap:wrap;}.cta-band{padding:32px 26px;text-align:center;justify-content:center;}.cta-band h2{font-size:22px;}}
+
+  .story-v2{display:grid;grid-template-columns:0.9fr 1.1fr;gap:0;border-radius:22px;overflow:hidden;background:var(--sky-deep);}
+
+  /* Why HevenX flip cards */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .why-card{perspective:1000px;height:180px;}
+  .why-card-inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.4,.2,.2,1);transform-style:preserve-3d;}
+  .why-card:hover .why-card-inner{transform:rotateY(180deg);}
+  .why-face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;text-align:center;}
+  .why-front{background:var(--surface);border:1px solid var(--line);}
+  .why-icon{font-size:30px;margin-bottom:12px;}
+  .why-front h3{font-size:14.5px;margin:0;color:var(--sky-deep);}
+  .why-back{background:var(--sky-deep);color:#fff;transform:rotateY(180deg);}
+  .why-back p{font-size:12.5px;color:#C9D6E6;margin:0;line-height:1.5;}
+  @media(max-width:920px){.why-grid{grid-template-columns:repeat(2,1fr);}}
+  .story-v2-stats{padding:44px 36px;display:flex;flex-direction:column;justify-content:center;gap:22px;background:linear-gradient(160deg,#1B3A63,#0F1B2E);}
+  .story-v2-stats .big{font-family:'Space Grotesk',sans-serif;font-size:58px;color:var(--gold);line-height:1;}
+  .story-v2-stats .big span{display:block;font-size:13px;color:#9FB4CE;font-family:'Inter',sans-serif;letter-spacing:0.05em;margin-top:8px;font-weight:500;}
+  .story-v2-mini{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px;}
+  .story-v2-mini div{border-top:2px solid rgba(255,255,255,0.15);padding-top:10px;}
+  .story-v2-mini b{display:block;font-family:'Space Grotesk',sans-serif;font-size:20px;color:#fff;}
+  .story-v2-mini span{font-size:11.5px;color:#9FB4CE;}
+  .story-v2-body{padding:48px;color:#fff;}
+  .story-v2-body .eyebrow{background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:var(--gold);}
+  .story-v2-body h2{font-size:29px;margin:0 0 18px;line-height:1.15;}
+  .story-v2-body p{color:#C9D6E6;font-size:15px;margin:0 0 16px;}
+  .story-quote{border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin:24px 0;font-family:'Space Grotesk',sans-serif;font-size:19px;color:#fff;font-style:normal;line-height:1.4;}
+  @media(max-width:920px){.story-v2{grid-template-columns:1fr;}.story-v2-stats,.story-v2-body{padding:32px;}}
+
+  .hero-stats b .stat-count{font-size:inherit;color:inherit;}
+  /* Four overlapping product photos */
+  #heroCollage{height:auto!important;aspect-ratio:1/1.02;max-width:510px;margin:0 auto;}
+  #heroCollage .collage-card{inset:auto;padding:2.4%;height:auto;aspect-ratio:1/1;transition:border-color .3s;}
+  #heroCollage .collage-card img{object-fit:contain;}
+  #heroCollage .collage-1{width:52%;left:0;top:0;z-index:2;}
+  #heroCollage .collage-2{width:51%;right:0;top:7%;z-index:3;}
+  #heroCollage .collage-3{width:51%;left:0;top:47%;z-index:4;}
+  #heroCollage .collage-4{width:50%;right:0;top:51%;z-index:5;--rot:-5deg;transform:rotate(-5deg);animation:popIn .6s ease .5s both,floatY 7s ease-in-out 1.2s infinite;}
+  #heroCollage .collage-card:hover,#heroCollage .collage-card:focus-visible{z-index:6;border-color:var(--gold);animation-play-state:paused;}
+  @media(prefers-reduced-motion:reduce){#heroCollage .collage-card{animation:none;}}
+</style>
 <meta property="og:locale" content="en_IN">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#16294A">
@@ -112,70 +294,140 @@
 </header>
 
 <main>
-  <section class="hm-hero wrap">
-    <div class="hm-hero-grid">
-      <div class="hm-copy">
-        <h1>Everyday appliances, <em>elevated.</em></h1>
-        <p>Kitchen, home, baby and EV essentials for Indian homes and shops, direct from the importer in Ahmedabad.</p>
-      </div>
-      <div class="hm-show">
-        <div class="collage-v2" id="heroCollage">
-          <a class="cg cg1" href="/products/ev-wallbox-charger-22kw"><span class="cg-in"><img src="/images/products/ev-wallbox-charger-22kw/1.webp" width="1000" height="1000" alt="HevenX EV Charger 22kW" decoding="async" fetchpriority="high"><span class="cg-lbl"><b>EV Charger 22kW</b><span>₹25,999</span></span></span></a>
-          <a class="cg cg2" href="/products/stand-mixer-1900w"><span class="cg-in"><img src="/images/products/stand-mixer-1900w/1.webp" width="1000" height="1000" alt="HevenX Dough Maker 1900W" decoding="async"><span class="cg-lbl"><b>Dough Maker 1900W</b><span>₹9,999</span></span></span></a>
-          <a class="cg cg3" href="/products/electric-cloth-dryer-2000w"><span class="cg-in"><img src="/images/electric-cloth-dryer.webp" width="1000" height="1000" alt="HevenX Electric Cloth Dryer" decoding="async"><span class="cg-lbl"><b>Electric Cloth Dryer</b><span>₹7,399</span></span></span></a>
-          <a class="cg cg4" href="/products/baby-changing-table-diaper-station"><span class="cg-in"><img src="/images/baby-changing-table-h.webp" width="1000" height="1000" alt="HevenX Baby Table H" decoding="async"><span class="cg-lbl"><b>Baby Table H</b><span>₹7,399</span></span></span></a>
+  <section class="hero wrap">
+    <div class="mesh-bg">
+      <div class="mesh-blob b1"></div>
+      <div class="mesh-blob b2"></div>
+      <div class="mesh-blob b3"></div>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow mono hero-eyebrow-anim rotating-badge">AVIRA GLOBAL · <span class="rb-text" id="rbText"><span class="rb-item show">IMPORTER &amp; WHOLESALER</span><span class="rb-item">SINCE 2018</span><span class="rb-item">PAN-INDIA DELIVERY</span></span></span>
+        <h1>Everyday appliances,<br><em>elevated.</em></h1>
+        <p>HevenX brings dependable, well-made home appliances, kitchen, baby and EV essentials to Indian homes and retailers — sourced, tested and ready to ship from Avira Global.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/shop">Browse the catalog</a>
+          <a class="btn btn-ghost" href="/wholesale">Bulk / wholesale enquiry</a>
+        </div>
+        <div class="hero-trust"><span>Direct importer since 2018</span><span>Pan-India delivery</span><span>Quick WhatsApp support</span></div>
+        <div class="hero-stats">
+          <div><b class="stat-count" data-count="14">0</b><span>products live</span></div>
+          <div><b class="stat-count" data-count="4">0</b><span>categories</span></div>
+          <div><b><span class="stat-count" data-count="2018">0</span></b><span>Avira Global founded</span></div>
         </div>
       </div>
-      <div class="hm-act">
-        <div class="hm-btns"><a class="btn btn-primary" href="/shop">Browse products</a><a class="btn btn-ghost" href="/wholesale">Bulk enquiry</a></div>
-        <ul class="hm-facts"><li>Importer since 2018</li><li>Pan-India delivery</li><li>7-day returns</li></ul>
+      <div class="hero-visual">
+        <div class="collage" id="heroCollage">
+          <a class="collage-card collage-1" href="/products/ev-wallbox-charger-22kw"><img width="520" height="520" src="/images/products/ev-wallbox-charger-22kw/card.webp" alt="HevenX 22kW EV wallbox charger" decoding="async" fetchpriority="high"></a>
+          <a class="collage-card collage-2" href="/products/electric-cloth-dryer-2000w"><img width="520" height="520" src="/images/electric-cloth-dryer-sm.webp" alt="HevenX 2000W electric cloth dryer" decoding="async"></a>
+          <a class="collage-card collage-3" href="/products/stand-mixer-1900w"><img width="520" height="520" src="/images/products/stand-mixer-1900w/card.webp" alt="HevenX 1900W dough maker and stand mixer" decoding="async"></a>
+          <a class="collage-card collage-4" href="/products/baby-changing-table-diaper-station"><img width="520" height="520" src="/images/baby-changing-table-h-sm.webp" alt="HevenX baby changing table and diaper station with toy arch" decoding="async"></a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head rv"><div><h2>Shop by category</h2></div></div>
-    <div class="hm-cats">
-      <a class="hm-cat rv" href="/shop?cat=kitchen"><span class="pic"><img src="/images/products/stand-mixer-1900w/card.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>Kitchen</b><small>5 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="hm-cat rv" href="/shop?cat=home"><span class="pic"><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>Home &amp; storage</b><small>3 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="hm-cat rv" href="/shop?cat=baby"><span class="pic"><img src="/images/baby-changing-table-h-sm.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>Baby</b><small>2 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="hm-cat rv" href="/shop?cat=power"><span class="pic"><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></span><span class="lbl"><span><b>EV &amp; power</b><small>4 products</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  <svg class="wave-divider" viewBox="0 0 1440 56" preserveAspectRatio="none"><path d="M0,32 C240,60 480,0 720,16 C960,32 1200,56 1440,24 L1440,56 L0,56 Z"></path></svg>
+
+  <section class="section wrap reveal">
+    <div class="section-head">
+      <div>
+        <h2>Shop by category</h2>
+        <p>Four categories, 14 products, one direct importer.</p>
+      </div>
+    </div>
+    <div class="cat-showcase reveal-stagger">
+      <a class="cat-tile" href="/shop?cat=kitchen">
+        <img loading="lazy" width="520" height="520" decoding="async" src="/images/coffee-maker-sm.webp" alt="Kitchen appliances">
+        <div class="cat-tile-label"><span class="mono">05 PRODUCTS</span><b>Kitchen</b></div>
+      </a>
+      <a class="cat-tile" href="/shop?cat=home">
+        <img loading="lazy" width="520" height="520" decoding="async" src="/images/electric-cloth-dryer-sm.webp" alt="Home essentials">
+        <div class="cat-tile-label"><span class="mono">03 PRODUCTS</span><b>Home &amp; storage</b></div>
+      </a>
+      <a class="cat-tile" href="/shop?cat=baby">
+        <img loading="lazy" width="520" height="520" decoding="async" src="/images/baby-changing-table-h-sm.webp" alt="Baby essentials">
+        <div class="cat-tile-label"><span class="mono">02 PRODUCTS</span><b>Baby</b></div>
+      </a>
+      <a class="cat-tile" href="/shop?cat=power">
+        <img loading="lazy" width="520" height="520" decoding="async" src="/images/products/ev-portable-charger-7-2kw/card.webp" alt="EV and power essentials">
+        <div class="cat-tile-label"><span class="mono">04 PRODUCTS</span><b>EV &amp; power</b></div>
+      </a>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head rv"><div><h2>Popular products</h2></div><a class="btn btn-ghost btn-sm" href="/shop">See all 14 products</a></div>
-    <div class="grid" id="featuredGrid">
-      <a class="card card-link rv" href="/products/electric-cloth-dryer-2000w"><div class="card-media"><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="HevenX 2000W electric cloth dryer with UV sterilisation and remote control" loading="lazy" decoding="async"><span class="sku mono">HVX-CD-2000</span><span class="cat-pill">Home</span><span class="badge-best">Best seller</span></div><div class="card-body"><h3>Electric Cloth Dryer 2000W</h3><p class="card-tagline">Dry up to 20 kg of laundry indoors, rain or shine.</p><div class="card-foot"><span class="price mono">₹7,399</span><span class="enquire">View details</span></div></div></a>
-      <a class="card card-link rv" href="/products/ev-portable-charger-7-2kw"><div class="card-media"><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2kW portable EV charger with Type 2 gun, industrial plug and socket" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-portable-charger-7-2kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-EVC-7K</span><span class="cat-pill">EV & Power</span></div><div class="card-body"><h3>EV Portable Charger 7.2kW (Type 2)</h3><p class="card-tagline">Carry-anywhere 7.2kW charging for single-phase homes.</p><div class="card-foot"><span class="price mono">₹18,999</span><span class="enquire">View details</span></div></div></a>
-      <a class="card card-link rv" href="/products/stand-mixer-1900w"><div class="card-media"><img src="/images/products/stand-mixer-1900w/card.webp" width="520" height="520" alt="HevenX 1900W stand mixer in black with 6.2 litre steel bowl" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/stand-mixer-1900w/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-DM-1900</span><span class="cat-pill">Kitchen</span></div><div class="card-body"><h3>Stand Mixer 1900W, 6.2L</h3><p class="card-tagline">More power and capacity for serious, frequent baking.</p><div class="card-foot"><span class="price mono">₹9,999</span><span class="enquire">View details</span></div></div></a>
-      <a class="card card-link rv" href="/products/baby-changing-table-x-frame"><div class="card-media"><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table in grey with storage basket and wheels" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/baby-changing-table-x-frame/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View details</span></div></div></a>
-      <a class="card card-link rv" href="/products/ev-wallbox-charger-22kw"><div class="card-media"><img src="/images/products/ev-wallbox-charger-22kw/card.webp" width="520" height="520" alt="HevenX 22kW EV wallbox charger with Type 2 gun and charging app" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-wallbox-charger-22kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"><span class="sku mono">HVX-EVC-22K</span><span class="cat-pill">EV & Power</span></div><div class="card-body"><h3>EV Wallbox Charger 22kW (Type 2)</h3><p class="card-tagline">Fast, fixed wall-mounted charging on a three-phase connection.</p><div class="card-foot"><span class="price mono">₹25,999</span><span class="enquire">View details</span></div></div></a>
-      <a class="card card-link rv" href="/products/espresso-coffee-maker-1050w"><div class="card-media"><img src="/images/coffee-maker-sm.webp" width="520" height="520" alt="HevenX 1050W 15 bar espresso coffee maker with steam wand" loading="lazy" decoding="async"><span class="sku mono">HVX-CM-1050</span><span class="cat-pill">Kitchen</span></div><div class="card-body"><h3>Espresso Coffee Maker 1050W, 15 Bar</h3><p class="card-tagline">Café-style espresso at your own counter.</p><div class="card-foot"><span class="price mono">₹8,999</span><span class="enquire">View details</span></div></div></a>
+  <section class="section wrap reveal">
+    <div class="section-head">
+      <div>
+        <h2>Popular HevenX products</h2>
+        <p>A quick look across the HevenX range — full catalog with prices and specs is one tap away.</p>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="/shop">View full catalog →</a>
+    </div>
+    <div class="grid reveal-stagger" id="featuredGrid">
+<a class="card card-link" href="/products/electric-cloth-dryer-2000w"><div class="card-media"><span class="sku mono">HVX-CD-2000</span><span class="cat-pill">Home</span><span class="badge-best">Best seller</span><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="HevenX 2000W electric cloth dryer with UV sterilisation and remote control" loading="lazy" decoding="async"></div><div class="card-body"><h3>Electric Cloth Dryer 2000W</h3><p class="card-tagline">Dry up to 20 kg of laundry indoors, rain or shine.</p><div class="card-foot"><span class="price mono">₹7,399</span><span class="enquire">View →</span></div></div></a>
+<a class="card card-link" href="/products/ev-portable-charger-7-2kw"><div class="card-media"><span class="sku mono">HVX-EVC-7K</span><span class="cat-pill">EV & Power</span><img src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2kW portable EV charger with Type 2 connector and 5 metre cable" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/ev-portable-charger-7-2kw/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>EV Portable Charger 7.2kW (Type 2)</h3><p class="card-tagline">Carry-anywhere 7.2kW charging for single-phase homes.</p><div class="card-foot"><span class="price mono">₹18,999</span><span class="enquire">View →</span></div></div></a>
+<a class="card card-link" href="/products/baby-changing-table-x-frame"><div class="card-media"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table with wheels and storage basket" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/baby-changing-table-x-frame/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View →</span></div></div></a>
+</div>
+    <div class="trust-bar">
+      <div class="trust-item"><span class="trust-icon">🚚</span><div><b>Direct importer</b><span>Sourced straight from manufacturers</span></div></div>
+      <div class="trust-item"><span class="trust-icon">📦</span><div><b>Wholesale ready</b><span>Bulk pricing for retailers</span></div></div>
+      <div class="trust-item"><span class="trust-icon">🇮🇳</span><div><b>Pan-India delivery</b><span>Retail and bulk orders</span></div></div>
+      <div class="trust-item"><span class="trust-icon">💬</span><div><b>Direct support</b><span>+91 99986 09761</span></div></div>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head rv"><div><h2>Why buy from HevenX</h2></div></div>
-    <div class="hm-why">
-      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg><h3>Pan-India delivery</h3><p>Retail and bulk orders shipped across India, with updates on WhatsApp.</p></div>
-      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h4v17zM3 21h18"/></svg><h3>Direct sourcing</h3><p>We buy straight from manufacturers, with no trading agents in between.</p></div>
-      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Up to 2-year warranty</h3><p>2 years on EV chargers and stand mixers, 1 year on the rest, plus 7-day returns.</p></div>
-      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.5-4.5A8 8 0 1 1 9 19z"/><path d="M9 11h6M9 14h4"/></svg><h3>Fast WhatsApp reply</h3><p>Every question goes straight to our Ahmedabad team.</p></div>
+  <section class="section wrap reveal">
+    <div class="section-head">
+      <div>
+        <h2>Why HevenX</h2>
+        <p>Hover a card to see what it means for you.</p>
+      </div>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-card">
+        <div class="why-card-inner">
+          <div class="why-face why-front"><span class="why-icon">🚚</span><h3>Pan-India delivery</h3></div>
+          <div class="why-face why-back"><p>Retail and bulk orders shipped across every state we serve, tracked on WhatsApp.</p></div>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-card-inner">
+          <div class="why-face why-front"><span class="why-icon">🏭</span><h3>Direct sourcing</h3></div>
+          <div class="why-face why-back"><p>We buy straight from manufacturers — no trading-agent layers pushing up your price.</p></div>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-card-inner">
+          <div class="why-face why-front"><span class="why-icon">💬</span><h3>Fast WhatsApp reply</h3></div>
+          <div class="why-face why-back"><p>Every enquiry — retail or bulk — goes straight to our team, no ticket queue.</p></div>
+        </div>
+      </div>
+      <div class="why-card">
+        <div class="why-card-inner">
+          <div class="why-face why-front"><span class="why-icon">🏢</span><h3>Since 2018</h3></div>
+          <div class="why-face why-back"><p>Avira Global has been importing and wholesaling from Ahmedabad since 2018.</p></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head rv"><div><h2>How ordering works</h2></div></div>
-    <ol class="hm-steps">
-      <li class="rv"><h3>Ask on WhatsApp</h3><p>Tap Buy on WhatsApp on any product, or fill the quote form below.</p></li>
-      <li class="rv"><h3>We confirm price and delivery</h3><p>You get the final price with GST and a delivery time.</p></li>
-      <li class="rv"><h3>We ship, you track</h3><p>Your order goes out with updates on WhatsApp.</p></li>
-    </ol>
+  <section class="section wrap reveal">
+    <div class="section-head">
+      <div>
+        <h2>How ordering works</h2>
+        <p>No accounts, no checkout forms — just a straight line from enquiry to delivery.</p>
+      </div>
+    </div>
+    <div class="process">
+      <div class="process-step"><div class="process-num">1</div><h3>Enquire on WhatsApp</h3><p>Tap Buy now on any product or fill the quote form — tell us what you need and how many.</p></div>
+      <div class="process-step"><div class="process-num">2</div><h3>We confirm price &amp; ETA</h3><p>Our team replies with final pricing, GST and an honest delivery timeline — retail or bulk.</p></div>
+      <div class="process-step"><div class="process-num">3</div><h3>We ship, you track</h3><p>Once confirmed, your order ships pan-India with updates straight on WhatsApp.</p></div>
+    </div>
   </section>
 
-  <section class="section wrap" id="quick-enquiry">
-    <div class="enq-band rv">
+  <section class="section wrap reveal" id="quick-enquiry">
+    <div class="enq-band">
       <div>
         <h2>Tell us what you need</h2>
         <p>One piece for your home or bulk stock for your shop. Our Ahmedabad team replies on WhatsApp with price, GST and delivery time.</p>
@@ -191,12 +443,28 @@
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="hm-about rv">
-      <div class="yr">2018<small>Importing and wholesaling from Ahmedabad ever since</small></div>
-      <div><h2>HevenX is the home brand of Avira Global</h2><p>Avira Global is a direct importer and wholesaler supplying home, kitchen, baby-care and EV essentials across India. Households and retailers buy from the same catalog, one piece or in bulk.</p><a class="btn btn-ghost" href="/about">About Avira Global</a></div>
+  <section class="section wrap reveal">
+    <div class="story-v2">
+      <div class="story-v2-stats">
+        <div class="big">2018<span>OPERATING AS A DIRECT IMPORTER &amp; WHOLESALER SINCE</span></div>
+        <div class="story-v2-mini">
+          <div><b>14+</b><span>Products across 4 categories</span></div>
+          <div><b>Pan-India</b><span>Retail &amp; wholesale delivery</span></div>
+          <div><b>Direct</b><span>Sourced straight from manufacturers</span></div>
+          <div><b>B2B + B2C</b><span>Retailers and households, both served</span></div>
+        </div>
+      </div>
+      <div class="story-v2-body">
+        <span class="eyebrow mono">AVIRA GLOBAL</span>
+        <h2>A major importer. A trusted wholesaler.</h2>
+        <p>Avira Global is a direct importer and wholesaler operating out of Ahmedabad since 2018, supplying home, kitchen, baby-care and EV essentials at scale across India. We source straight from manufacturers — no layers of trading agents — and stock deep enough to fulfil both large retail orders and single-unit household purchases from the same catalog.</p>
+        <blockquote class="story-quote">"From one warehouse in Ahmedabad to shelves across India — built on direct sourcing and dependable supply."</blockquote>
+        <p>HevenX is the consumer-facing arm of that operation: the same catalog our retail partners stock, priced and packaged for households buying direct.</p>
+        <a class="btn btn-primary" href="/about">Read more about Avira Global →</a>
+      </div>
     </div>
   </section>
+
 </main>
 
 <footer>
@@ -237,10 +505,72 @@
   <svg viewBox="0 0 32 32" fill="#fff"><path d="M16.03 3C9.4 3 4 8.4 4 15.03c0 2.32.65 4.48 1.78 6.33L4 29l7.85-1.72a11.9 11.9 0 0 0 4.18.75c6.63 0 12.03-5.4 12.03-12.03C28.06 8.4 22.66 3 16.03 3zm0 21.86c-1.9 0-3.66-.53-5.16-1.45l-.37-.22-4.66 1.02 1.05-4.53-.24-.38a9.77 9.77 0 0 1-1.53-5.27c0-5.44 4.43-9.87 9.9-9.87 5.46 0 9.9 4.43 9.9 9.87 0 5.45-4.44 9.83-9.89 9.83zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.2-.24-.57-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.47 0 1.46 1.06 2.87 1.21 3.06.15.2 2.09 3.19 5.06 4.47.71.3 1.26.48 1.69.62.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
 </a>
 
-<script src="/js/home.js?v=20261226h"></script>
+<script>
+const revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('in-view');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+revealEls.forEach(el => io.observe(el));
+
+// Animated count-up stats
+function animateCount(el){
+  const target = parseInt(el.dataset.count, 10);
+  const duration = 1200;
+  const start = performance.now();
+  function tick(now){
+    const p = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(target * eased);
+    if(p < 1) requestAnimationFrame(tick);
+    else el.textContent = target;
+  }
+  requestAnimationFrame(tick);
+}
+const countEls = document.querySelectorAll('.stat-count');
+const countIO = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      animateCount(entry.target);
+      countIO.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+countEls.forEach(el => countIO.observe(el));
+
+// Mouse parallax on hero collage
+const heroCollage = document.getElementById('heroCollage');
+if(heroCollage && window.matchMedia('(min-width: 921px)').matches){
+  document.querySelector('.hero-visual').addEventListener('mousemove', (e) => {
+    const rect = heroCollage.getBoundingClientRect();
+    const x = (e.clientX - rect.left - rect.width/2) / rect.width;
+    const y = (e.clientY - rect.top - rect.height/2) / rect.height;
+    heroCollage.style.transform = `rotateY(${x*8}deg) rotateX(${-y*8}deg)`;
+  });
+  document.querySelector('.hero-visual').addEventListener('mouseleave', () => {
+    heroCollage.style.transform = 'rotateY(0) rotateX(0)';
+  });
+}
+
+// Rotating eyebrow badge — clean JS-driven crossfade, no overlap
+const rbText = document.getElementById('rbText');
+if(rbText){
+  const items = rbText.querySelectorAll('.rb-item');
+  let rbIndex = 0;
+  setInterval(() => {
+    items[rbIndex].classList.remove('show');
+    rbIndex = (rbIndex + 1) % items.length;
+    items[rbIndex].classList.add('show');
+  }, 2800);
+}
+</script>
 <script src="/js/site-config.js?v=20261226e" defer></script>
 <script src="/js/enquiry.js?v=20261226b" defer></script>
-<script src="/js/common-2.js?v=20261226h" defer></script>
+<script src="/js/common-2.js?v=20261226j" defer></script>
 <script src="/js/cart-2.js?v=20261225" defer></script>
 </body>
 </html>
