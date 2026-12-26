@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
-<link rel="stylesheet" href="/css/style-2.css?v=20261226">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226c">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -163,21 +163,13 @@
 </head>
 <body>
 
-<div class="topbar">
-  <div class="wrap topbar-inner">
-    <div class="topbar-left">
-      <a href="https://wa.me/919998609761" target="_blank" rel="noopener">+91 99986 09761</a>
-      <a href="mailto:hevenx.ecom@gmail.com">hevenx.ecom@gmail.com</a>
-    </div>
-    <span class="topbar-domain">www.hevenx.in</span>
-  </div>
-</div>
 <header>
   <div class="wrap nav">
     <a class="brand-logo" href="/"><img src="/images/logo.png" alt="HevenX by Avira Global"></a>
-    <nav class="navlinks">
+    <nav class="navlinks" aria-label="Main">
       <a href="/">Home</a>
-      <a href="/shop" class="active">Shop</a>
+      <a href="/shop" class="active" aria-current="page">Shop</a>
+      <a href="/wholesale">Wholesale</a>
       <a href="/blog/">Guides</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
@@ -189,11 +181,12 @@
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="/">Home</a>
-      <a href="/shop" class="active">Shop</a>
-      <a href="/blog/">Guides</a>
-      <a href="/about">About</a>
-      <a href="/contact">Contact</a>
-      <a href="/faq">FAQ</a>
+    <a href="/shop" class="active" aria-current="page">Shop</a>
+    <a href="/wholesale">Wholesale</a>
+    <a href="/blog/">Guides</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="/faq">FAQ</a>
     <a href="/cart">Cart</a>
     <a class="btn btn-primary mn-cta" href="/contact">Enquire now</a>
   </div>
@@ -219,6 +212,16 @@
         <a class="btn btn-ghost" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20to%20buy%3A%20Portable%20Ice%20Maker%2012kg%2F24h%20(HVX-IM-12H)%20-%20%E2%82%B97%2C999.%20Please%20confirm%20availability." target="_blank" rel="noopener">Buy on WhatsApp</a>
       </div>
       <p class="pd-share"><a href="https://wa.me/?text=Portable%20Ice%20Maker%2012kg%2F24h%20-%20HevenX%20https%3A%2F%2Fhevenx.in%2Fproducts%2Fportable-ice-maker-12kg" target="_blank" rel="noopener">Share this product on WhatsApp</a></p>
+      <form class="enq" data-enquiry="I want a quote for: Portable Ice Maker 12kg/24h (HVX-IM-12H)" data-place="product form">
+        <h2>Get price and delivery time</h2>
+        <p>Fill this in and it opens as a ready message on WhatsApp.</p>
+        <div class="enq-grid">
+          <label>City or pincode<input data-label="City/pincode" required maxlength="60"></label>
+          <label>Quantity<input data-label="Quantity" type="number" inputmode="numeric" min="1" value="1" required></label>
+          <label class="wide">Buying for<select data-label="Buying for"><option>Home use</option><option>Shop or resale (wholesale price)</option><option>Office, society or project</option></select></label>
+        </div>
+        <button class="btn btn-wa" type="submit">Get quote on WhatsApp</button>
+      </form>
       <ul class="pd-bullets"><li>Up to 12 kg of ice in 24 hours</li><li>9 bullet-shaped ice cubes in about 6 to 8 minutes</li><li>1.2 litre water tank</li><li>Self-cleaning function</li><li>Two ice sizes to choose from</li><li>1-year warranty</li></ul>
       <div class="pd-desc">
         <h2>About this product</h2>
@@ -235,7 +238,7 @@
     <div class="section-head"><div><h2>You might also like</h2></div></div>
     <div class="grid"><a class="card card-link" href="/products/omelette-maker-750w"><div class="card-media"><span class="sku mono">HVX-OM-750</span><span class="cat-pill">Kitchen</span><img src="/images/omelette-maker-sm.webp" width="520" height="520" alt="HevenX 750W electric omelette maker with non-stick plates" loading="lazy" decoding="async"></div><div class="card-body"><h3>Omelette Maker 750W</h3><p class="card-tagline">Fluffy omelettes and scrambled eggs, fast.</p><div class="card-foot"><span class="price mono">₹2,999</span><span class="enquire">View →</span></div></div></a>
 <a class="card card-link" href="/products/stand-mixer-1500w"><div class="card-media"><span class="sku mono">HVX-DM-1500</span><span class="cat-pill">Kitchen</span><img src="/images/stand-mixer-1500w-sm.webp" width="520" height="520" alt="HevenX 1500W stand mixer with 5 litre stainless steel bowl" loading="lazy" decoding="async"></div><div class="card-body"><h3>Stand Mixer 1500W, 5L</h3><p class="card-tagline">A reliable everyday mixer for dough, batter and cream.</p><div class="card-foot"><span class="price mono">₹6,999</span><span class="enquire">View →</span></div></div></a>
-<a class="card card-link" href="/products/stand-mixer-1900w"><div class="card-media"><span class="sku mono">HVX-DM-1900</span><span class="cat-pill">Kitchen</span><img src="/images/products/stand-mixer-1900w/card.webp" width="520" height="520" alt="HevenX 1900W stand mixer with 6.2 litre bowl" loading="lazy" decoding="async"></div><div class="card-body"><h3>Stand Mixer 1900W, 6.2L</h3><p class="card-tagline">More power and capacity for serious, frequent baking.</p><div class="card-foot"><span class="price mono">₹9,999</span><span class="enquire">View →</span></div></div></a></div>
+<a class="card card-link" href="/products/stand-mixer-1900w"><div class="card-media"><span class="sku mono">HVX-DM-1900</span><span class="cat-pill">Kitchen</span><img src="/images/products/stand-mixer-1900w/card.webp" width="520" height="520" alt="HevenX 1900W stand mixer with 6.2 litre bowl" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/stand-mixer-1900w/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>Stand Mixer 1900W, 6.2L</h3><p class="card-tagline">More power and capacity for serious, frequent baking.</p><div class="card-foot"><span class="price mono">₹9,999</span><span class="enquire">View →</span></div></div></a></div>
   </div>
 </section>
 </main>
@@ -243,6 +246,7 @@
 <div class="sticky-buy" id="stickyBuy">
   <div class="sb-price mono">₹7,999</div>
   <button class="btn btn-primary" type="button" data-add-cart="HVX-IM-12H">Add to cart</button>
+  <a class="btn btn-wa" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20the%20best%20price%20for%3A%20Portable%20Ice%20Maker%2012kg/24h%20%28HVX-IM-12H%29" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <footer>
@@ -260,6 +264,7 @@
       <a href="/shop">Shop catalog</a>
       <a href="/about">About Avira Global</a>
       <a href="/contact">Get a quote</a>
+      <a href="/wholesale">Wholesale &amp; dealers</a>
       <a href="/returns-warranty">Returns &amp; warranty</a>
     </div>
     <div class="foot-col">
@@ -286,9 +291,11 @@
 (function(){var s=document.getElementById('stickyBuy'),a=document.querySelector('.pd-actions');
 if(s&&a&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){s.classList.toggle('show',!x.isIntersecting);});}).observe(a);}})();
 </script>
+<script src="/js/site-config.js?v=20261226b" defer></script>
+<script src="/js/enquiry.js?v=20261226b" defer></script>
 <script src="/js/common-2.js?v=20261225" defer></script>
 <script src="/js/cart-2.js?v=20261225" defer></script>
 <script src="/js/reviews-data.js?v=20261226" defer></script>
-<script src="/js/product-extras.js?v=20261226" defer></script>
+<script src="/js/product-extras.js?v=20261226c" defer></script>
 </body>
 </html>

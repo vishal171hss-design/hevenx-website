@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
-<link rel="stylesheet" href="/css/style-2.css?v=20261226">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226c">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -173,21 +173,13 @@
 </head>
 <body>
 
-<div class="topbar">
-  <div class="wrap topbar-inner">
-    <div class="topbar-left">
-      <a href="https://wa.me/919998609761" target="_blank" rel="noopener">+91 99986 09761</a>
-      <a href="mailto:hevenx.ecom@gmail.com">hevenx.ecom@gmail.com</a>
-    </div>
-    <span class="topbar-domain">www.hevenx.in</span>
-  </div>
-</div>
 <header>
   <div class="wrap nav">
     <a class="brand-logo" href="/"><img src="/images/logo.png" alt="HevenX by Avira Global"></a>
-    <nav class="navlinks">
+    <nav class="navlinks" aria-label="Main">
       <a href="/">Home</a>
-      <a href="/shop" class="active">Shop</a>
+      <a href="/shop" class="active" aria-current="page">Shop</a>
+      <a href="/wholesale">Wholesale</a>
       <a href="/blog/">Guides</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
@@ -199,11 +191,12 @@
   </div>
   <div class="mobile-nav" id="mobileNav">
     <a href="/">Home</a>
-      <a href="/shop" class="active">Shop</a>
-      <a href="/blog/">Guides</a>
-      <a href="/about">About</a>
-      <a href="/contact">Contact</a>
-      <a href="/faq">FAQ</a>
+    <a href="/shop" class="active" aria-current="page">Shop</a>
+    <a href="/wholesale">Wholesale</a>
+    <a href="/blog/">Guides</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="/faq">FAQ</a>
     <a href="/cart">Cart</a>
     <a class="btn btn-primary mn-cta" href="/contact">Enquire now</a>
   </div>
@@ -229,6 +222,16 @@
         <a class="btn btn-ghost" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20to%20buy%3A%20Baby%20Changing%20Table%20%26%20Diaper%20Station%20(HVX-BCT-H)%20-%20%E2%82%B97%2C399.%20Please%20confirm%20availability." target="_blank" rel="noopener">Buy on WhatsApp</a>
       </div>
       <p class="pd-share"><a href="https://wa.me/?text=Baby%20Changing%20Table%20%26%20Diaper%20Station%20-%20HevenX%20https%3A%2F%2Fhevenx.in%2Fproducts%2Fbaby-changing-table-diaper-station" target="_blank" rel="noopener">Share this product on WhatsApp</a></p>
+      <form class="enq" data-enquiry="I want a quote for: Baby Changing Table &amp; Diaper Station (HVX-BCT-H)" data-place="product form">
+        <h2>Get price and delivery time</h2>
+        <p>Fill this in and it opens as a ready message on WhatsApp.</p>
+        <div class="enq-grid">
+          <label>City or pincode<input data-label="City/pincode" required maxlength="60"></label>
+          <label>Quantity<input data-label="Quantity" type="number" inputmode="numeric" min="1" value="1" required></label>
+          <label class="wide">Buying for<select data-label="Buying for"><option>Home use</option><option>Shop or resale (wholesale price)</option><option>Office, society or project</option></select></label>
+        </div>
+        <button class="btn btn-wa" type="submit">Get quote on WhatsApp</button>
+      </form>
       <ul class="pd-bullets"><li><span><b>Everything within reach:</b> top baskets, side pouches and a bottom shelf keep diapers, wipes and clothes in one place</span></li><li><span><b>Hanging toy arch included:</b> helps keep your baby engaged during changes</span></li><li><span><b>High-carbon steel frame:</b> a stable, solid base for daily use</span></li><li><span><b>Padded, waterproof surface:</b> wipes clean quickly</span></li><li><span><b>Lockable wheels:</b> roll it between nursery and bedroom</span></li><li><span><b>Quick self-assembly:</b> sets up without special tools</span></li><li><span><b>Compact size:</b> 93 x 78 x 77 cm, made for Indian apartments</span></li></ul>
       <div class="pd-desc">
         <h2>About this product</h2>
@@ -243,7 +246,7 @@
   <div class="bulk-band"><div><h2>Retailer, dealer or bulk buyer?</h2><p>Get wholesale pricing on Baby Changing Table H straight from the importer. Share your quantity and city on WhatsApp and we reply with a quote.</p></div><a class="btn btn-primary" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20wholesale%20pricing%20for%20Baby%20Changing%20Table%20H.%20Quantity%3A%20___%20%20City%3A%20___" target="_blank" rel="noopener">Ask for wholesale price</a></div>
   <div class="related-strip">
     <div class="section-head"><div><h2>You might also like</h2></div></div>
-    <div class="grid"><a class="card card-link" href="/products/baby-changing-table-x-frame"><div class="card-media"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table with wheels and storage basket" loading="lazy" decoding="async"></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View →</span></div></div></a>
+    <div class="grid"><a class="card card-link" href="/products/baby-changing-table-x-frame"><div class="card-media"><span class="sku mono">HVX-BCT-X</span><span class="cat-pill">Baby</span><img src="/images/products/baby-changing-table-x-frame/card.webp" width="520" height="520" alt="HevenX X-frame baby changing table with wheels and storage basket" loading="lazy" decoding="async"><img class="card-alt" src="/images/products/baby-changing-table-x-frame/card-2.webp" width="520" height="520" alt="" loading="lazy" decoding="async"></div><div class="card-body"><h3>Baby Changing Table, X-Frame</h3><p class="card-tagline">Compact rolling changing station with safety strap and storage.</p><div class="card-foot"><span class="price mono">₹5,799</span><span class="enquire">View →</span></div></div></a>
 <a class="card card-link" href="/products/electric-cloth-dryer-2000w"><div class="card-media"><span class="sku mono">HVX-CD-2000</span><span class="cat-pill">Home</span><span class="badge-best">Best seller</span><img src="/images/electric-cloth-dryer-sm.webp" width="520" height="520" alt="HevenX 2000W electric cloth dryer with UV sterilisation and remote control" loading="lazy" decoding="async"></div><div class="card-body"><h3>Electric Cloth Dryer 2000W</h3><p class="card-tagline">Dry up to 20 kg of laundry indoors, rain or shine.</p><div class="card-foot"><span class="price mono">₹7,399</span><span class="enquire">View →</span></div></div></a>
 <a class="card card-link" href="/products/omelette-maker-750w"><div class="card-media"><span class="sku mono">HVX-OM-750</span><span class="cat-pill">Kitchen</span><img src="/images/omelette-maker-sm.webp" width="520" height="520" alt="HevenX 750W electric omelette maker with non-stick plates" loading="lazy" decoding="async"></div><div class="card-body"><h3>Omelette Maker 750W</h3><p class="card-tagline">Fluffy omelettes and scrambled eggs, fast.</p><div class="card-foot"><span class="price mono">₹2,999</span><span class="enquire">View →</span></div></div></a></div>
   </div>
@@ -253,6 +256,7 @@
 <div class="sticky-buy" id="stickyBuy">
   <div class="sb-price mono">₹7,399</div>
   <button class="btn btn-primary" type="button" data-add-cart="HVX-BCT-H">Add to cart</button>
+  <a class="btn btn-wa" href="https://wa.me/919998609761?text=Hi%20HevenX%2C%20I%20want%20the%20best%20price%20for%3A%20Baby%20Changing%20Table%20%26%20Diaper%20Station%20%28HVX-BCT-H%29" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <footer>
@@ -270,6 +274,7 @@
       <a href="/shop">Shop catalog</a>
       <a href="/about">About Avira Global</a>
       <a href="/contact">Get a quote</a>
+      <a href="/wholesale">Wholesale &amp; dealers</a>
       <a href="/returns-warranty">Returns &amp; warranty</a>
     </div>
     <div class="foot-col">
@@ -296,9 +301,11 @@
 (function(){var s=document.getElementById('stickyBuy'),a=document.querySelector('.pd-actions');
 if(s&&a&&'IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){s.classList.toggle('show',!x.isIntersecting);});}).observe(a);}})();
 </script>
+<script src="/js/site-config.js?v=20261226b" defer></script>
+<script src="/js/enquiry.js?v=20261226b" defer></script>
 <script src="/js/common-2.js?v=20261225" defer></script>
 <script src="/js/cart-2.js?v=20261225" defer></script>
 <script src="/js/reviews-data.js?v=20261226" defer></script>
-<script src="/js/product-extras.js?v=20261226" defer></script>
+<script src="/js/product-extras.js?v=20261226c" defer></script>
 </body>
 </html>
