@@ -369,10 +369,6 @@ button.enquire{border:0;cursor:pointer;font:inherit;font-weight:600;}
 @media(max-width:380px){.card-body h3{font-size:13px;}.hero h1{font-size:30px!important;}}
 body{overflow-x:hidden;}
 .hero{overflow:visible!important;background:none!important;}
-@media(max-width:768px){
-  #featuredGrid .card:last-child:nth-child(odd){grid-column:1/-1;}
-  #featuredGrid .card:last-child:nth-child(odd) .card-media{aspect-ratio:16/10;}
-}
 .mesh-bg{display:none!important;}
 main{background:radial-gradient(900px 420px at 88% 0,rgba(240,169,59,.18),transparent 65%),radial-gradient(800px 460px at 8% 8%,rgba(62,111,168,.14),transparent 65%);background-repeat:no-repeat;background-size:100% 760px;}
 .rotating-badge .rb-text{display:inline!important;}
