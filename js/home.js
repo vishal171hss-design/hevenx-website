@@ -21,32 +21,38 @@
     tb.blur();
   });
 
-  // EV charging time
-  var ev = document.getElementById('ev');
-  if(ev){
-    var CH = {
-      '7.2': { url: '/products/ev-portable-charger-7-2kw', img: '/images/products/ev-portable-charger-7-2kw/card.webp', alt: 'HevenX 7.2 kW portable EV charger' },
-      '22': { url: '/products/ev-wallbox-charger-22kw', img: '/images/products/ev-wallbox-charger-22kw/card.webp', alt: 'HevenX 22 kW EV wallbox charger' }
+  // Closer look: points on the photo and the list beside it work together
+  var spot = document.getElementById('spot');
+  if(spot){
+    var tabs = Array.from(spot.querySelectorAll('[role=tab]')), panels = Array.from(spot.querySelectorAll('.sp-panel'));
+    var cur = 0, step = 0, auto = !matchMedia('(prefers-reduced-motion: reduce)').matches, visible = false;
+    var mark = function(n){
+      step = n;
+      panels[cur].querySelectorAll('[data-n]').forEach(function(b){ b.classList.toggle('on', Number(b.dataset.n) === n); });
     };
-    var kw = '7.2', $ = function(id){ return document.getElementById(id); };
-    var draw = function(){
-      var kwh = Number($('evBat').value);
-      var min = Math.round(kwh / (Number(kw) * 0.9) * 60 / 5) * 5;
-      $('evKwh').textContent = kwh + ' kWh';
-      $('evTime').textContent = Math.floor(min / 60) + ' h' + (min % 60 ? ' ' + (min % 60) + ' min' : '');
-      ev.style.setProperty('--fill', Math.max(2, Math.min(12, min / 60)).toFixed(1) + 's');
-      ev.style.setProperty('--flow', kw === '22' ? '.45s' : '1.1s');
+    var pick = function(n, focus){
+      cur = n;
+      tabs.forEach(function(t, k){ t.setAttribute('aria-selected', String(k === n)); t.tabIndex = k === n ? 0 : -1; });
+      panels.forEach(function(p, k){ p.hidden = k !== n; p.classList.toggle('swap', k === n); });
+      if(focus) tabs[n].focus();
+      mark(0);
     };
-    $('evBat').addEventListener('input', draw);
-    ev.querySelectorAll('[data-kw]').forEach(function(b){
-      b.addEventListener('click', function(){
-        kw = b.dataset.kw;
-        ev.querySelectorAll('[data-kw]').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
-        $('evImg').src = CH[kw].img; $('evImg').alt = CH[kw].alt;
-        $('evLink').href = CH[kw].url; $('evLink').textContent = 'See the ' + kw + ' kW charger';
-        draw();
+    tabs.forEach(function(t, k){
+      t.addEventListener('click', function(){ pick(k); });
+      t.addEventListener('keydown', function(e){
+        var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if(d){ e.preventDefault(); pick((k + d + tabs.length) % tabs.length, true); }
       });
     });
-    draw();
+    spot.querySelectorAll('[data-n]').forEach(function(b){
+      var on = function(){ auto = false; mark(Number(b.dataset.n)); };
+      b.addEventListener('click', on);
+      b.addEventListener('focus', on);
+      b.addEventListener('pointerenter', function(e){ if(e.pointerType === 'mouse') on(); });
+    });
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ visible = es[0].isIntersecting; }, { threshold: 0.3 }).observe(spot);
+    // Shows each point in turn until the visitor picks one
+    setInterval(function(){ if(auto && visible && !document.hidden) mark((step + 1) % 4); }, 2400);
+    mark(0);
   }
 })();

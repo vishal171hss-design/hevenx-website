@@ -207,7 +207,7 @@
   #heroCollage .collage-card:hover,#heroCollage .collage-card:focus-visible{z-index:6;border-color:var(--gold);animation-play-state:paused;}
   @media(prefers-reduced-motion:reduce){#heroCollage .collage-card{animation:none;}}
 </style>
-<link rel="stylesheet" href="/css/home.css?v=20261226m">
+<link rel="stylesheet" href="/css/home.css?v=20261226n">
 <meta property="og:locale" content="en_IN">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#16294A">
@@ -358,23 +358,24 @@
   </section>
 
   <section class="section wrap">
-    <div class="ev rv" id="ev">
-      <div class="ev-form">
-        <h2>How long will your EV take to charge?</h2>
-        <p>Set your car's battery size and pick a charger.</p>
-        <label class="ev-range"><span>Battery size <output id="evKwh">40 kWh</output></span><input type="range" id="evBat" min="15" max="100" step="1" value="40"></label>
-        <div class="ev-pick" role="group" aria-label="Charger">
-          <button type="button" data-kw="7.2" aria-pressed="true"><b>7.2 kW</b>Portable, single-phase</button>
-          <button type="button" data-kw="22" aria-pressed="false"><b>22 kW</b>Wallbox, three-phase</button>
-        </div>
-        <a class="btn btn-primary" id="evLink" href="/products/ev-portable-charger-7-2kw">See the 7.2 kW charger</a>
-        <p class="ev-note">Estimate for an empty to full charge with about 10% loss. Your car may accept less power than the charger gives, so check its AC charging limit.</p>
+    <div class="section-head rv"><div><h2>Take a closer look</h2><p>Tap a point on the photo to see what it does.</p></div></div>
+    <div class="sp rv" id="spot">
+      <div class="sp-tabs" role="tablist" aria-label="Main products"><button type="button" role="tab" id="spt0" aria-controls="spp0" aria-selected="true" tabindex="0"><img src="/images/products/ev-wallbox-charger-22kw/1-thumb.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><span>EV Charger 22kW</span></button><button type="button" role="tab" id="spt1" aria-controls="spp1" aria-selected="false" tabindex="-1"><img src="/images/products/stand-mixer-1900w/1-thumb.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><span>Dough Maker 1900W</span></button><button type="button" role="tab" id="spt2" aria-controls="spp2" aria-selected="false" tabindex="-1"><img src="/images/electric-cloth-dryer-sm.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><span>Electric Cloth Dryer</span></button><button type="button" role="tab" id="spt3" aria-controls="spp3" aria-selected="false" tabindex="-1"><img src="/images/baby-changing-table-h-sm.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><span>Baby Table H</span></button></div>
+      <div class="sp-panel" role="tabpanel" id="spp0" aria-labelledby="spt0">
+        <div class="sp-photo"><img src="/images/products/ev-wallbox-charger-22kw/1.webp" width="1000" height="1000" alt="HevenX 22kW EV wallbox charger" loading="lazy" decoding="async"><button type="button" class="sp-dot" style="left:39%;top:28%" data-n="0" aria-label="4.3 inch live screen"><span></span></button><button type="button" class="sp-dot" style="left:41%;top:67%" data-n="1" aria-label="Tap a card to start"><span></span></button><button type="button" class="sp-dot" style="left:63%;top:46%" data-n="2" aria-label="Emergency stop"><span></span></button><button type="button" class="sp-dot" style="left:79%;top:62%" data-n="3" aria-label="Type 2 plug, 5 m cable"><span></span></button></div>
+        <div class="sp-info"><h3>EV Charger 22kW <span>₹25,999</span></h3><ul><li><button type="button" data-n="0"><b>4.3 inch live screen</b><span>See current, voltage, power and temperature.</span></button></li><li><button type="button" data-n="1"><b>Tap a card to start</b><span>2 RFID cards included, or use the Tuya app.</span></button></li><li><button type="button" data-n="2"><b>Emergency stop</b><span>A side button stops charging at once.</span></button></li><li><button type="button" data-n="3"><b>Type 2 plug, 5 m cable</b><span>Fits most electric cars sold in India.</span></button></li></ul><a class="btn btn-primary" href="/products/ev-wallbox-charger-22kw">See full details</a></div>
       </div>
-      <div class="ev-stage">
-        <img id="evImg" src="/images/products/ev-portable-charger-7-2kw/card.webp" width="520" height="520" alt="HevenX 7.2 kW portable EV charger" loading="lazy" decoding="async">
-        <svg class="ev-wire" viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20C30 20 30 32 60 20S90 20 120 20"/><path class="flow" d="M0 20C30 20 30 32 60 20S90 20 120 20"/></svg>
-        <div class="ev-bat" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M13 2L5 13.5h5.5L10 22l8.5-12H13z"/></svg></div>
-        <p class="ev-time" aria-live="polite"><b id="evTime">6 h 10 min</b>empty to full</p>
+      <div class="sp-panel" role="tabpanel" id="spp1" aria-labelledby="spt1" hidden>
+        <div class="sp-photo"><img src="/images/products/stand-mixer-1900w/1.webp" width="1000" height="1000" alt="HevenX 1900W dough maker" loading="lazy" decoding="async"><button type="button" class="sp-dot" style="left:57%;top:20%" data-n="0" aria-label="1900W copper motor"><span></span></button><button type="button" class="sp-dot" style="left:39%;top:60%" data-n="1" aria-label="6.2 litre steel bowl"><span></span></button><button type="button" class="sp-dot" style="left:81%;top:70%" data-n="2" aria-label="6 speeds plus pulse"><span></span></button><button type="button" class="sp-dot" style="left:33%;top:39%" data-n="3" aria-label="Splash guard lid"><span></span></button></div>
+        <div class="sp-info"><h3>Dough Maker 1900W <span>₹9,999</span></h3><ul><li><button type="button" data-n="0"><b>1900W copper motor</b><span>Made for roti, bread and pizza dough.</span></button></li><li><button type="button" data-n="1"><b>6.2 litre steel bowl</b><span>Room for big family batches.</span></button></li><li><button type="button" data-n="2"><b>6 speeds plus pulse</b><span>Slow for kneading, fast for cream.</span></button></li><li><button type="button" data-n="3"><b>Splash guard lid</b><span>Add ingredients while it mixes.</span></button></li></ul><a class="btn btn-primary" href="/products/stand-mixer-1900w">See full details</a></div>
+      </div>
+      <div class="sp-panel" role="tabpanel" id="spp2" aria-labelledby="spt2" hidden>
+        <div class="sp-photo"><img src="/images/electric-cloth-dryer.webp" width="1000" height="1000" alt="HevenX 2000W electric cloth dryer" loading="lazy" decoding="async"><button type="button" class="sp-dot" style="left:38%;top:27%" data-n="0" aria-label="Up to 20 kg of clothes"><span></span></button><button type="button" class="sp-dot" style="left:30%;top:90%" data-n="1" aria-label="2000W heating with timer"><span></span></button><button type="button" class="sp-dot" style="left:20%;top:62%" data-n="2" aria-label="Dries indoors in any weather"><span></span></button><button type="button" class="sp-dot" style="left:78%;top:42%" data-n="3" aria-label="Foldable cabinet"><span></span></button></div>
+        <div class="sp-info"><h3>Electric Cloth Dryer <span>₹7,399</span></h3><ul><li><button type="button" data-n="0"><b>Up to 20 kg of clothes</b><span>Two layers to hang and spread laundry.</span></button></li><li><button type="button" data-n="1"><b>2000W heating with timer</b><span>Set the drying time with the remote.</span></button></li><li><button type="button" data-n="2"><b>Dries indoors in any weather</b><span>Useful in monsoon and in flats with no balcony.</span></button></li><li><button type="button" data-n="3"><b>Foldable cabinet</b><span>Packs away when you do not need it.</span></button></li></ul><a class="btn btn-primary" href="/products/electric-cloth-dryer-2000w">See full details</a></div>
+      </div>
+      <div class="sp-panel" role="tabpanel" id="spp3" aria-labelledby="spt3" hidden>
+        <div class="sp-photo"><img src="/images/baby-changing-table-h.webp" width="1000" height="1000" alt="HevenX baby changing table H" loading="lazy" decoding="async"><button type="button" class="sp-dot" style="left:53%;top:7%" data-n="0" aria-label="Hanging toy arch"><span></span></button><button type="button" class="sp-dot" style="left:45%;top:28%" data-n="1" aria-label="Padded, waterproof top"><span></span></button><button type="button" class="sp-dot" style="left:66%;top:42%" data-n="2" aria-label="Baskets and side pouches"><span></span></button><button type="button" class="sp-dot" style="left:47%;top:90%" data-n="3" aria-label="Lockable wheels"><span></span></button></div>
+        <div class="sp-info"><h3>Baby Table H <span>₹7,399</span></h3><ul><li><button type="button" data-n="0"><b>Hanging toy arch</b><span>Keeps your baby busy during changes.</span></button></li><li><button type="button" data-n="1"><b>Padded, waterproof top</b><span>Wipes clean quickly.</span></button></li><li><button type="button" data-n="2"><b>Baskets and side pouches</b><span>Diapers, wipes and lotion within reach.</span></button></li><li><button type="button" data-n="3"><b>Lockable wheels</b><span>Roll it from nursery to bedroom.</span></button></li></ul><a class="btn btn-primary" href="/products/baby-changing-table-diaper-station">See full details</a></div>
       </div>
     </div>
   </section>
@@ -539,7 +540,7 @@ if(rbText){
   }, 2800);
 }
 </script>
-<script src="/js/home.js?v=20261226m"></script>
+<script src="/js/home.js?v=20261226n"></script>
 <script src="/js/site-config.js?v=20261226e" defer></script>
 <script src="/js/enquiry.js?v=20261226b" defer></script>
 <script src="/js/common-2.js?v=20261226k" defer></script>
