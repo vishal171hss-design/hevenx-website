@@ -16,8 +16,8 @@ document.addEventListener('DOMContentLoaded', function(){
 
   // WhatsApp popup bubble
   const waFloat = document.querySelector('.wa-float');
-  // Not on phones, where it would cover the products
-  if(waFloat && window.innerWidth > 768 && !sessionStorage.getItem('waPopupShown')){
+  // Not on phones or the homepage, where it would cover the products
+  if(waFloat && window.innerWidth > 768 && !document.getElementById('heroCollage') && !sessionStorage.getItem('waPopupShown')){
     const popup = document.createElement('div');
     popup.className = 'wa-popup';
     popup.innerHTML = `
