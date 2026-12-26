@@ -23,7 +23,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
 <link rel="canonical" href="https://hevenx.in/">
-<link rel="stylesheet" href="/css/style-2.css?v=20261226p">
+<link rel="stylesheet" href="/css/style-2.css?v=20261226q">
 <style>
   .hero{padding:64px 0 56px;position:relative;overflow:hidden;}
   .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
@@ -173,7 +173,7 @@
   .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
   .why-card{perspective:1000px;height:180px;}
   .why-card-inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.4,.2,.2,1);transform-style:preserve-3d;}
-  .why-card:focus .why-card-inner,.why-card:hover .why-card-inner{transform:rotateY(180deg);}
+  .why-card:hover .why-card-inner{transform:rotateY(180deg);}
   .why-face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;text-align:center;}
   .why-front{background:var(--surface);border:1px solid var(--line);}
   .why-icon{font-size:30px;margin-bottom:12px;}
@@ -207,7 +207,7 @@
   #heroCollage .collage-card:hover,#heroCollage .collage-card:focus-visible{z-index:6;border-color:var(--gold);animation-play-state:paused;}
   @media(prefers-reduced-motion:reduce){#heroCollage .collage-card{animation:none;}}
 </style>
-<link rel="stylesheet" href="/css/home.css?v=20261226p">
+<link rel="stylesheet" href="/css/home.css?v=20261226q">
 <meta property="og:locale" content="en_IN">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#16294A">
@@ -353,37 +353,12 @@
   </section>
 
   <section class="section wrap">
-    <div class="section-head">
-      <div>
-        <h2>Why HevenX</h2>
-        <p>Touch or hover a card to see what it means for you.</p>
-      </div>
-    </div>
-    <div class="why-grid ">
-      <div class="why-card rv" tabindex="0">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">🚚</span><h3>Pan-India delivery</h3></div>
-          <div class="why-face why-back"><p>Retail and bulk orders shipped across every state we serve, tracked on WhatsApp.</p></div>
-        </div>
-      </div>
-      <div class="why-card rv" tabindex="0">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">🏭</span><h3>Direct sourcing</h3></div>
-          <div class="why-face why-back"><p>We buy straight from manufacturers — no trading-agent layers pushing up your price.</p></div>
-        </div>
-      </div>
-      <div class="why-card rv" tabindex="0">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">💬</span><h3>Fast WhatsApp reply</h3></div>
-          <div class="why-face why-back"><p>Every enquiry — retail or bulk — goes straight to our team, no ticket queue.</p></div>
-        </div>
-      </div>
-      <div class="why-card rv" tabindex="0">
-        <div class="why-card-inner">
-          <div class="why-face why-front"><span class="why-icon">🏢</span><h3>Since 2018</h3></div>
-          <div class="why-face why-back"><p>Avira Global has been importing and wholesaling from Ahmedabad since 2018.</p></div>
-        </div>
-      </div>
+    <div class="section-head rv"><div><h2>Why buy from HevenX</h2></div></div>
+    <div class="hm-why">
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg><h3>Pan-India delivery</h3><p>Retail and bulk orders shipped across India, with updates on WhatsApp.</p></div>
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h4v17zM3 21h18"/></svg><h3>Direct sourcing</h3><p>We buy straight from manufacturers, with no trading agents in between.</p></div>
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Up to 2-year warranty</h3><p>2 years on EV chargers and stand mixers, 1 year on the rest, plus 7-day returns.</p></div>
+      <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.5-4.5A8 8 0 1 1 9 19z"/><path d="M9 11h6M9 14h4"/></svg><h3>Fast WhatsApp reply</h3><p>Every question goes straight to our Ahmedabad team.</p></div>
     </div>
   </section>
 
@@ -537,7 +512,7 @@ if(rbText){
   }, 2800);
 }
 </script>
-<script src="/js/home.js?v=20261226p"></script>
+<script src="/js/home.js?v=20261226q"></script>
 <script src="/js/site-config.js?v=20261226e" defer></script>
 <script src="/js/enquiry.js?v=20261226b" defer></script>
 <script src="/js/common-2.js?v=20261226k" defer></script>
