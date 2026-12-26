@@ -438,7 +438,4 @@ html,body{overflow-x:clip;}
 @media(hover:none){.pd-arrow{display:none;}}
 @media(max-width:860px){.pd-thumbs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;}}
 
-/* Second photo when the cursor is on a product card */
-.card-media .card-alt{display:none;}
-@media(hover:hover){.card-media .card-alt{display:block;position:absolute;inset:0;opacity:0;transition:opacity .25s ease;}.card:hover .card-alt{opacity:1;}}
 
