@@ -18,7 +18,8 @@
 .show-stage{position:relative;aspect-ratio:1/.92;background:#fff;overflow:hidden;}
 .show-slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .5s ease,visibility 0s .5s;}
 .show-slide img{width:84%;height:88%;object-fit:contain;transform:translateX(70px) scale(.94);transition:transform .8s cubic-bezier(.2,.8,.2,1);}
-.show-slide.fill img{width:100%;height:100%;object-fit:cover;}
+.show-slide.fill{background:#F5F5F5;}
+.show-slide.fill img{width:100%;height:100%;object-fit:contain;}
 .show-slide.on{opacity:1;visibility:visible;transition:opacity .5s ease;}
 .show-slide.on img{transform:none;}
 .show-slide.was img{transform:translateX(-70px) scale(.94);}
